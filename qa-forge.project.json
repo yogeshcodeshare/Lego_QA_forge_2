@@ -10,5 +10,12 @@
   },
   "pages": [],
   "features": [],
-  "createdBy": "qa-forge-extension"
+  "createdBy": "qa-forge-extension",
+  "environments": [
+    {
+      "name": "dev",
+      "baseUrl": "https://elegodv.me-retail.com/saudi-en",
+      "production": false
+    }
+  ]
 }
