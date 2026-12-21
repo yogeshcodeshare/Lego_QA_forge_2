@@ -1,6 +1,6 @@
 # Lego QA forge 2 Web Automation Document
 
-> Built from the repository on 2026-12-21 (commit 385179c). Do not edit: run `npm run doc:automation`. Rules: docs/automation/RULES.md.
+> Built from the repository on 2026-12-21 (commit 912414b). Do not edit: run `npm run doc:automation`. Rules: docs/automation/RULES.md.
 
 ## Contents
 
@@ -294,6 +294,7 @@ Only features found in the code are listed, with the number of files using them.
 | Environment | Website | Production |
 | --- | --- | --- |
 | production | https://elegoqa.me-retail.com/saudi-en | yes: @payment never runs, @destructive only when asked |
+| dev | https://elegodv.me-retail.com/saudi-en | no |
 
 | Suite | Picks tests | Browsers | About |
 | --- | --- | --- | --- |
