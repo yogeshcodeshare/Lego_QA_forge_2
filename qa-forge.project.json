@@ -1,0 +1,14 @@
+{
+  "templateVersion": "0.1.0",
+  "project": {
+    "name": "Lego QA forge 2",
+    "description": "",
+    "baseUrl": "https://elegoqa.me-retail.com/saudi-en",
+    "homePath": "/",
+    "locale": "en-US",
+    "pageLoadSlaMs": 5000
+  },
+  "pages": [],
+  "features": [],
+  "createdBy": "qa-forge-extension"
+}
