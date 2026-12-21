@@ -1,6 +1,6 @@
-# My Project Web Automation Document
+# Lego QA forge 2 Web Automation Document
 
-> Built from the repository on 2026-12-18 (commit 15ce7cb). Do not edit: run `npm run doc:automation`. Rules: docs/automation/RULES.md.
+> Built from the repository on 2026-12-21 (commit 385179c). Do not edit: run `npm run doc:automation`. Rules: docs/automation/RULES.md.
 
 ## Contents
 
@@ -31,11 +31,11 @@
 
 ## 2. Introduction
 
-This document describes the automated testing of **My Project**. It is built from the project repository on every change, so it always matches the code.
+This document describes the automated testing of **Lego QA forge 2**. It is built from the project repository on every change, so it always matches the code.
 
 | Item | Value |
 | --- | --- |
-| Website | https://example.com/ |
+| Website | https://elegoqa.me-retail.com/saudi-en/ |
 | Pages covered | – |
 | Features covered | – |
 | Test cases | 2 (2 automated, 0 manual or planned) |
@@ -107,8 +107,6 @@ A test imports `test` from the fixtures, gets its page objects, runs its steps t
 .qa-forge/                    (1 file)
 docs/                         Documents: recordings of features, this automation document. (3 files)
   automation/                 The Web Automation Document and its rules. (3 files)
-examples/                     Reference example project. (20 files)
-  sample-shop/                (20 files)
 scripts/                      Command-line tools: run a suite, check test cases, summaries. (11 files)
   qa-forge/                   QA Forge tools (CLI, MCP server, notifications, this document). (8 files)
 specs/                        Test plans (AI planner format). (1 file)
@@ -295,7 +293,7 @@ Only features found in the code are listed, with the number of files using them.
 
 | Environment | Website | Production |
 | --- | --- | --- |
-| production | https://example.com | yes: @payment never runs, @destructive only when asked |
+| production | https://elegoqa.me-retail.com/saudi-en | yes: @payment never runs, @destructive only when asked |
 
 | Suite | Picks tests | Browsers | About |
 | --- | --- | --- | --- |
@@ -327,7 +325,7 @@ Only features found in the code are listed, with the number of files using them.
 
 Every case is a happy path so far: add negative, boundary or error cases for the important rules (QA Forge proposes them per rule).
 
-**Arrange / Act / Assert:** 12 of 12 tests follow it ✔
+**Arrange / Act / Assert:** 2 of 2 tests follow it ✔
 
 ### Page: home
 
