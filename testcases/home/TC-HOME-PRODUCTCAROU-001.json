@@ -1,0 +1,27 @@
+{
+  "id": "TC-HOME-PRODUCTCAROU-001",
+  "title": "Section 'View All' links open their categories",
+  "scenario": "Vehicles section 'View All' opens /saudi-en/shop-by/interest/vehicles (different from the Vehicles tile by design, Q2), and New sets 'View All' opens /saudi-en/new",
+  "page": "home",
+  "feature": "product-carousels",
+  "priority": "p1",
+  "suites": [
+    "regression"
+  ],
+  "automation": "automated",
+  "risk": "none",
+  "riskBy": "ai",
+  "technique": "equivalence",
+  "spec": "tests/home/tc-home-productcarou-001.spec.ts",
+  "steps": [
+    "Open /saudi-en/",
+    "Click 'View All' next to Vehicles",
+    "Check that 'VEHICLES' (/saudi-en/shop-by/interest/vehicles) opens with products",
+    "Go back and click 'View All' next to 'New sets'",
+    "Check that 'NEW' (/saudi-en/new) opens with products"
+  ],
+  "expected": "Each View All opens its own section category.",
+  "source": "feature-recording",
+  "recording": "docs/features/tour-home/2026-12-21-cvlhhf/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R20. Plan: specs/language-switch.plan.md scenario 1.28. Playwright code generated from the plan (rule-based)."
+}

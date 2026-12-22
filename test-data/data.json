@@ -1,3 +1,58 @@
 {
-  "$comment": "Project test data (search terms, coupons, store names…). Never put passwords or personal data here: use .env / CI secrets."
+  "$comment": "Project test data (search terms, coupons, store names…). Never put passwords or personal data here: use .env / CI secrets.",
+  "ai": {
+    "TC-HOME-SEARCH-001": {
+      "twoChars": "41",
+      "threeChars": "416"
+    },
+    "TC-HOME-SEARCH-002": {
+      "query": "416"
+    },
+    "TC-HOME-SEARCH-003": {
+      "query": "Turtle"
+    },
+    "TC-HOME-SEARCH-004": {
+      "query": "41697",
+      "price": "99"
+    },
+    "TC-HOME-SEARCH-005": {
+      "query": "416"
+    },
+    "TC-SEARCH-GEN-001": {
+      "query": "416",
+      "noResults": "zzqxwv"
+    },
+    "TC-SEARCH-GEN-002": {
+      "special": "<>",
+      "spaced": "  416  "
+    },
+    "TC-WISHLIST-HEADER-001": {
+      "email": "<test account email>",
+      "password": "<test account password>"
+    },
+    "TC-HOME-MINICART-001": {
+      "email": "<test account email>",
+      "password": "<test account password>"
+    },
+    "TC-ACCOUNT-ACCOUNTMENU-001": {
+      "email": "<test account email>",
+      "password": "<test account password>"
+    },
+    "TC-ACCOUNT-ACCOUNTMENU-002": {
+      "email": "<test account email>",
+      "password": "<test account password>"
+    },
+    "TC-LOGIN-ACCOUNTMENU-001": {
+      "email": "<test account email>",
+      "password": "<test account password>"
+    },
+    "TC-LOGIN-ACCOUNTMENU-002": {
+      "email": "<test account email>",
+      "wrongPassword": "Wrong#Pass123"
+    },
+    "TC-HOME-NEWSLETTER-001": {
+      "bad1": "test@",
+      "bad2": "abc"
+    }
+  }
 }

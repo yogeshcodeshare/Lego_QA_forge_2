@@ -1,0 +1,33 @@
+{
+  "id": "TC-HOME-SEARCH-002",
+  "title": "Item number suggestion opens the product page",
+  "scenario": "Typing part of an item number shows suggestions, and clicking '416 97' opens Turtle Protection Vehicle",
+  "description": "Search for 416 as in the recording.",
+  "page": "home",
+  "feature": "search",
+  "priority": "p0",
+  "suites": [
+    "sanity",
+    "smoke",
+    "regression"
+  ],
+  "automation": "automated",
+  "risk": "none",
+  "riskBy": "ai",
+  "technique": "positive",
+  "spec": "tests/home/tc-home-search-002.spec.ts",
+  "steps": [
+    "Open /saudi-en/",
+    "Type '416' into 'Enter Keyword or Item'",
+    "Check that the suggestion box shows products with image, name and price, 'View All' and 'Search For'",
+    "Click the suggestion '416 97'",
+    "Check that /saudi-en/turtle-protection-vehicle-41697 opens with title 'Turtle Protection Vehicle', a price and Add to Cart"
+  ],
+  "testData": {
+    "query": "416"
+  },
+  "expected": "The product page of item 41697 opens.",
+  "source": "feature-recording",
+  "recording": "docs/features/tour-home/2026-12-21-cvlhhf/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R9, R10. Plan: specs/language-switch.plan.md scenario 1.11. Playwright code generated from the plan (rule-based)."
+}

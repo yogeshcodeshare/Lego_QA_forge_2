@@ -1,0 +1,25 @@
+{
+  "id": "TC-HOME-PROMOBANNERS-001",
+  "title": "Every home page banner button opens a matching page",
+  "scenario": "Each banner 'Shop now' (hero, Speed Champions, Technic, City, Icons, F1, Saudi National day 'BUY 2 GET 1') opens a page that matches the banner and lists products",
+  "description": "Uses a run-time loop so new banners are covered too. Tester: 'each banner has a button, check it redirects to the correct category page'.",
+  "page": "home",
+  "feature": "promo-banners",
+  "priority": "p1",
+  "suites": [
+    "regression"
+  ],
+  "automation": "automated",
+  "risk": "none",
+  "riskBy": "ai",
+  "technique": "positive",
+  "spec": "tests/home/tc-home-promobanners-001.spec.ts",
+  "steps": [
+    "Open /saudi-en/",
+    "For every banner button on the page: click it, check that the page matches the banner, lists products and images load, then go back"
+  ],
+  "expected": "Every banner opens the right category with products.",
+  "source": "feature-recording",
+  "recording": "docs/features/tour-home/2026-12-21-cvlhhf/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R19. Plan: specs/language-switch.plan.md scenario 1.26. Playwright code generated from the plan (rule-based)."
+}

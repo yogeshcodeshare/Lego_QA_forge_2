@@ -1,0 +1,31 @@
+{
+  "id": "TC-HOME-SEARCH-003",
+  "title": "Keyword (product name) search suggestion opens a product",
+  "scenario": "A text keyword (name class) shows product suggestions, and any suggested product opens its page",
+  "description": "Name keyword instead of item number.",
+  "page": "home",
+  "feature": "search",
+  "priority": "p1",
+  "suites": [
+    "regression"
+  ],
+  "automation": "automated",
+  "risk": "none",
+  "riskBy": "ai",
+  "technique": "equivalence",
+  "spec": "tests/home/tc-home-search-003.spec.ts",
+  "steps": [
+    "Open /saudi-en/",
+    "Type 'Turtle' into 'Enter Keyword or Item'",
+    "Check that product suggestions and 'View All' appear",
+    "Click any product in the 'Products' block",
+    "Check that its product page opens with title, price and Add to Cart"
+  ],
+  "testData": {
+    "query": "Turtle"
+  },
+  "expected": "Suggestions match the name, and the clicked product opens.",
+  "source": "feature-recording",
+  "recording": "docs/features/tour-home/2026-12-21-cvlhhf/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R9, R10. Plan: specs/language-switch.plan.md scenario 1.12. Playwright code generated from the plan (rule-based)."
+}

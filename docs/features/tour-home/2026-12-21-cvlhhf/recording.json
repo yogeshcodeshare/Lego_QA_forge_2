@@ -1,0 +1,5030 @@
+{
+  "feature": "tour-home",
+  "page": "home",
+  "startUrl": "https://elegoqa.me-retail.com/saudi-en/",
+  "recordedAt": "2026-12-21T11:20:14.292Z",
+  "steps": [
+    {
+      "idx": 1,
+      "type": "navigate",
+      "text": "Open /saudi-en/",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "Okay so this is the home page of a QA environment",
+      "screenshot": "screenshots/01.jpg"
+    },
+    {
+      "idx": 2,
+      "type": "click",
+      "text": "Click link \"العربية\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "Uh in the left side it is showing the Lego certified store okay then beside this the language is there uh if we want this whole website it's converted into two different languages one is English and another is Arabic if we clicked on Arabic language word",
+      "context": {
+        "text": "LEGO® CERTIFIED STORE العربية Previous Get 10% off on your first LEGO app order use code: APP10 Free delivery when you spend SAR 250Read More Get 10% off on your first LEGO app order use code: APP10 Free delivery when you spend SAR 250Read ",
+        "images": [
+          {
+            "alt": "",
+            "file": "404.png"
+          },
+          {
+            "alt": "",
+            "file": "404.png"
+          },
+          {
+            "alt": "",
+            "file": "404.png"
+          },
+          {
+            "alt": "",
+            "file": "404.png"
+          }
+        ]
+      },
+      "screenshot": "screenshots/02.jpg"
+    },
+    {
+      "idx": 3,
+      "type": "landed",
+      "text": "Lands on home page \"متجر LEGO® المعتمد في السعودية\"",
+      "url": "https://elegoqa.me-retail.com/saudi-ar/",
+      "screenshot": "screenshots/03.jpg"
+    },
+    {
+      "idx": 4,
+      "type": "click",
+      "text": "Click link \"English\"",
+      "url": "https://elegoqa.me-retail.com/saudi-ar/",
+      "note": "The whole website will converted into a Arabic language okay and if a user wanted to see the website in English so he just wanted to click on a English word",
+      "context": {
+        "text": "متجر ليغو® معتمد English Previous APP10 :خصم 10% على أول طلب من خلال التطبيق استخدم كود شحن مجاني لكل طلب أكثر من 250 ر.س اضغط هنا APP10 :خصم 10% على أول طلب من خلال التطبيق استخدم كود شحن مجاني لكل طلب أكثر من 250 ر.س اضغط هنا APP10 :خصم 1",
+        "images": [
+          {
+            "alt": "",
+            "file": "404.png"
+          },
+          {
+            "alt": "",
+            "file": "404.png"
+          },
+          {
+            "alt": "",
+            "file": "404.png"
+          },
+          {
+            "alt": "",
+            "file": "404.png"
+          }
+        ]
+      },
+      "screenshot": "screenshots/04.jpg"
+    },
+    {
+      "idx": 5,
+      "type": "landed",
+      "text": "Lands on home page \"LEGO® KSA CERTIFIED STORE\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "Okay Then In the left side it shows the left side top side it shows the Lego icon okay logo of a website then beside this three categories are there shop by exclusive and new Okay",
+      "screenshot": "screenshots/05.jpg"
+    },
+    {
+      "idx": 6,
+      "type": "click",
+      "text": "Click element div.menu-container.horizontal-menu > div.menu.horizontal > ul.md-top-menu-items > li.showonclick.dropdown:nth-of-type(1)",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "If I clicked on Shopify it shows the subcategory as a theme interest age",
+      "context": {
+        "text": "SHOP BY Themes Interests Age Price LEGO® Merchandise Occasions Hard to find Retiring Soon Coming soon Architecture Batman™ BrickHeadz Brick Sketches™ Botanical Collection City Classic Creator 3in1 Creator Expert DC Despicable Me 4 Disney™ D",
+        "images": [
+          {
+            "alt": "",
+            "file": "1-2_Years_2.jpeg"
+          },
+          {
+            "alt": "",
+            "file": "3-5_Years_1.jpeg"
+          },
+          {
+            "alt": "",
+            "file": "6-8_Years.jpeg"
+          },
+          {
+            "alt": "",
+            "file": "9-11_Years.jpeg"
+          }
+        ]
+      },
+      "screenshot": "screenshots/06.jpg"
+    },
+    {
+      "idx": 7,
+      "type": "click",
+      "text": "Click link \"Themes\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "Price Lego merchandise of oceans and different days if uh if any user can click like a on a theme I clicked so it will shows the different Subcategories as well okay and user if clicked on any of the",
+      "context": {
+        "text": "Themes Interests Age Price LEGO® Merchandise Occasions Hard to find Retiring Soon Coming soon",
+        "images": []
+      },
+      "screenshot": "screenshots/07.jpg"
+    },
+    {
+      "idx": 8,
+      "type": "click",
+      "text": "Click link \"Architecture\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "Sub category like architecture",
+      "context": {
+        "text": "Architecture Batman™ BrickHeadz Brick Sketches™ Botanical Collection City Classic Creator 3in1 Creator Expert DC Despicable Me 4 Disney™ Disney™ Frozen Disney Mickey and Friends DOTS DUPLO® Friends Harry Potter™ Ideas Jurassic World™ LEGO® ",
+        "images": []
+      },
+      "screenshot": "screenshots/08.jpg"
+    },
+    {
+      "idx": 9,
+      "type": "landed",
+      "text": "Lands on category page \"Architecture\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/shop-by/themes/lego-architecture",
+      "note": "It will ended on a product listing page or a category page okay so this is the architecture category page again he wanted to go to home you just have to click on a left side Uh Lego",
+      "screenshot": "screenshots/09.jpg"
+    },
+    {
+      "idx": 10,
+      "type": "click",
+      "text": "Click link \"store logo\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/shop-by/themes/lego-architecture",
+      "note": "Uh logo",
+      "context": {
+        "text": "",
+        "images": [
+          {
+            "alt": "LEGO KSA",
+            "file": "LEGOKSA_LOGO.png"
+          }
+        ]
+      },
+      "screenshot": "screenshots/10.jpg"
+    },
+    {
+      "idx": 11,
+      "type": "landed",
+      "text": "Lands on home page \"LEGO® KSA CERTIFIED STORE\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "So we come uh to the Homepage exclusion new at the category in inside the exclusion you there is no any subcategory okay So next is search",
+      "screenshot": "screenshots/11.jpg"
+    },
+    {
+      "idx": 12,
+      "type": "fill",
+      "text": "Type \"416\" into combobox \"Enter Keyword or Item\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "When I clicked on search icon It opens the search field where we can add Either a text Sq ID so tax minimum 3 text we require to add if we add two letters it Uh search anything we required to at least add three characters Okay then see the I added three character bum then only it is searching Four one six C416 I added this Skuid each item has a SQL ID of a 5-digit 5 or more So I at least we can add three digits then only it will search okay and it also search given some suggestions like a below search for it is showing",
+      "screenshot": "screenshots/12.jpg"
+    },
+    {
+      "idx": 13,
+      "type": "click",
+      "text": "Click link \"416 97\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "Four one six nine seven so if if any user clicked over there it will open that particular right Okay",
+      "context": {
+        "text": "Products 4 View All 1 Hamster Wheel ‎⃁‎ 129 Pony-Washing Stable ‎⃁‎ 48 Turtle Protection Vehicle ‎⃁‎ 58 Search For <phone>",
+        "images": [
+          {
+            "alt": "Hamster Wheel",
+            "file": "31155_F1.jpg"
+          },
+          {
+            "alt": "Pony-Washing Stable",
+            "file": "216631540_1_.jpg"
+          },
+          {
+            "alt": "Turtle Protection Vehicle",
+            "file": "216146249_1_.jpg"
+          }
+        ]
+      },
+      "screenshot": "screenshots/13.jpg"
+    },
+    {
+      "idx": 14,
+      "type": "landed",
+      "text": "Lands on product page \"Turtle Protection Vehicle\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/turtle-protection-vehicle-41697",
+      "note": "So that particular item it is open",
+      "screenshot": "screenshots/14.jpg"
+    },
+    {
+      "idx": 15,
+      "type": "click",
+      "text": "Click link \"store logo\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/turtle-protection-vehicle-41697",
+      "context": {
+        "text": "",
+        "images": [
+          {
+            "alt": "LEGO KSA",
+            "file": "LEGOKSA_LOGO.png"
+          }
+        ]
+      },
+      "screenshot": "screenshots/15.jpg"
+    },
+    {
+      "idx": 16,
+      "type": "landed",
+      "text": "Lands on home page \"LEGO® KSA CERTIFIED STORE\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "Again we are going to home Then beside this search icon",
+      "screenshot": "screenshots/16.jpg"
+    },
+    {
+      "idx": 17,
+      "type": "fill",
+      "text": "Type \"qw\" into combobox \"Enter Keyword or Item\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "It has a yes yes of course in a search If Add any letters At right side of this letter it is a cross symbol icon is there for clear field",
+      "screenshot": "screenshots/17.jpg"
+    },
+    {
+      "idx": 18,
+      "type": "click",
+      "text": "Click button \"Clear Field\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "When user clicked on it it will clear the Fields Then next beside this search It shows the",
+      "context": {
+        "text": "SHOP BY EXCLUSIVE NEW Wishlist 20 items 3 3items",
+        "images": [
+          {
+            "alt": "LEGO KSA",
+            "file": "LEGOKSA_LOGO.png"
+          },
+          {
+            "alt": "",
+            "file": "1-2_Years_2.jpeg"
+          },
+          {
+            "alt": "",
+            "file": "3-5_Years_1.jpeg"
+          },
+          {
+            "alt": "",
+            "file": "6-8_Years.jpeg"
+          }
+        ]
+      },
+      "screenshot": "screenshots/18.jpg"
+    },
+    {
+      "idx": 19,
+      "type": "click",
+      "text": "Click link \"Wishlist 20 items\" near \"3 3items\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "context": {
+        "text": "Wishlist 20 items 3 3items",
+        "images": [
+          {
+            "alt": "Ninja Dragon Riyu's Battle",
+            "file": "71855_p1.jpg"
+          }
+        ]
+      },
+      "screenshot": "screenshots/19.jpg"
+    },
+    {
+      "idx": 20,
+      "type": "landed",
+      "text": "Lands on page \"Wishlist\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/wishlist/",
+      "note": "Heart symbol which is a favorite okay I clicked on heart symbol Which is a wish list okay it will directly land it on a wishlist page",
+      "screenshot": "screenshots/20.jpg"
+    },
+    {
+      "idx": 21,
+      "type": "click",
+      "text": "Click link \"My Cart 3 3 items\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/wishlist/",
+      "note": "Beside this wish list it is a cart icon So a mini card it is opening okay mini card is opening so",
+      "context": {
+        "text": "3 3items",
+        "images": [
+          {
+            "alt": "Ninja Dragon Riyu's Battle",
+            "file": "71855_p1.jpg"
+          }
+        ]
+      },
+      "screenshot": "screenshots/21.jpg"
+    },
+    {
+      "idx": 22,
+      "type": "click",
+      "text": "Click button \"Close\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/wishlist/",
+      "note": "And above icon",
+      "context": {
+        "text": "Close Ninja Dragon Riyu&#039;s Battle Qty Remove 3 Items in Cart Checkout Securely View and Edit Cart",
+        "images": [
+          {
+            "alt": "Ninja Dragon Riyu's Battle",
+            "file": "71855_p1.jpg"
+          }
+        ]
+      },
+      "screenshot": "screenshots/22.jpg"
+    },
+    {
+      "idx": 23,
+      "type": "click",
+      "text": "Click element ul.header.links > li.customer-welcome:nth-of-type(2) > span.customer-name > button.action.switch",
+      "url": "https://elegoqa.me-retail.com/saudi-en/wishlist/",
+      "context": {
+        "text": "LEGO® CERTIFIED STORE العربية Previous Get 10% off on your first LEGO app order use code: APP10 Free delivery when you spend SAR 250Read More Get 10% off on your first LEGO app order use code: APP10 Free delivery when you spend SAR 250Read ",
+        "images": [
+          {
+            "alt": "",
+            "file": "404.png"
+          },
+          {
+            "alt": "",
+            "file": "404.png"
+          },
+          {
+            "alt": "",
+            "file": "404.png"
+          },
+          {
+            "alt": "",
+            "file": "404.png"
+          }
+        ]
+      },
+      "screenshot": "screenshots/23.jpg"
+    },
+    {
+      "idx": 24,
+      "type": "click",
+      "text": "Click link \"Logout\" near \"You are now logged in as: test test\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/wishlist/",
+      "note": "About the card icon it shows the user login or not okay so here here it is uh not any logging",
+      "context": {
+        "text": "You are now logged in as: test test MY ACCOUNT LOGOUT",
+        "images": []
+      },
+      "screenshot": "screenshots/24.jpg"
+    },
+    {
+      "idx": 25,
+      "type": "landed",
+      "text": "Lands on page \"You are signed out\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/customer/account/logoutSuccess/",
+      "note": "You just log out And you are signing required again we have to click code same icon",
+      "screenshot": "screenshots/25.jpg"
+    },
+    {
+      "idx": 26,
+      "type": "click",
+      "text": "Click link \"Sign In\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "context": {
+        "text": "LEGO® CERTIFIED STORE العربية Previous Get 10% off on your first LEGO app order use code: APP10 Free delivery when you spend SAR 250Read More Get 10% off on your first LEGO app order use code: APP10 Free delivery when you spend SAR 250Read ",
+        "images": [
+          {
+            "alt": "",
+            "file": "404.png"
+          },
+          {
+            "alt": "",
+            "file": "404.png"
+          },
+          {
+            "alt": "",
+            "file": "404.png"
+          },
+          {
+            "alt": "",
+            "file": "404.png"
+          }
+        ]
+      },
+      "screenshot": "screenshots/26.jpg"
+    },
+    {
+      "idx": 27,
+      "type": "landed",
+      "text": "Lands on page \"Account\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/customer/account/login/referer/aHR0cHM6Ly9lbGVnb3FhLm1lLXJldGFpbC5jb20vc2F1ZGktZW4v/",
+      "note": "So it will landed on Login page",
+      "screenshot": "screenshots/27.jpg"
+    },
+    {
+      "idx": 28,
+      "type": "click",
+      "text": "Click textbox \"Email\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/customer/account/login/referer/aHR0cHM6Ly9lbGVnb3FhLm1lLXJldGFpbC5jb20vc2F1ZGktZW4v/",
+      "screenshot": "screenshots/28.jpg"
+    },
+    {
+      "idx": 29,
+      "type": "click",
+      "text": "Click textbox \"Password Password\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/customer/account/login/referer/aHR0cHM6Ly9lbGVnb3FhLm1lLXJldGFpbC5jb20vc2F1ZGktZW4v/",
+      "screenshot": "screenshots/29.jpg"
+    },
+    {
+      "idx": 30,
+      "type": "click",
+      "text": "Click button \"Sign In\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/customer/account/login/referer/aHR0cHM6Ly9lbGVnb3FhLm1lLXJldGFpbC5jb20vc2F1ZGktZW4v/",
+      "note": "Uh we have to put email address and password and clicked on sign in",
+      "context": {
+        "text": "Dont have an account yet? Register Email Password Show Password Sign In Forgot Your Password?",
+        "images": []
+      },
+      "screenshot": "screenshots/30.jpg"
+    },
+    {
+      "idx": 31,
+      "type": "landed",
+      "text": "Lands on home page \"LEGO® KSA CERTIFIED STORE\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "So it will sign in okay",
+      "screenshot": "screenshots/31.jpg"
+    },
+    {
+      "idx": 32,
+      "type": "click",
+      "text": "Click element ul.header.links > li.customer-welcome:nth-of-type(2) > span.customer-name._shown > button.action.switch",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "After sign in if we click on Same on the type account and clicked on my account",
+      "context": {
+        "text": "LEGO® CERTIFIED STORE العربية Previous Get 10% off on your first LEGO app order use code: APP10 Free delivery when you spend SAR 250Read More Get 10% off on your first LEGO app order use code: APP10 Free delivery when you spend SAR 250Read ",
+        "images": [
+          {
+            "alt": "",
+            "file": "404.png"
+          },
+          {
+            "alt": "",
+            "file": "404.png"
+          },
+          {
+            "alt": "",
+            "file": "404.png"
+          },
+          {
+            "alt": "",
+            "file": "404.png"
+          }
+        ]
+      },
+      "screenshot": "screenshots/32.jpg"
+    },
+    {
+      "idx": 33,
+      "type": "click",
+      "text": "Click link \"My Account\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "context": {
+        "text": "You are now logged in as: test test MY ACCOUNT LOGOUT",
+        "images": []
+      },
+      "screenshot": "screenshots/33.jpg"
+    },
+    {
+      "idx": 34,
+      "type": "landed",
+      "text": "Lands on page /saudi-en/customer/account/",
+      "url": "https://elegoqa.me-retail.com/saudi-en/customer/account/",
+      "screenshot": "screenshots/34.jpg"
+    },
+    {
+      "idx": 35,
+      "type": "click",
+      "text": "Click link \"store logo\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/customer/account/",
+      "note": "It moves to the my account page",
+      "context": {
+        "text": "",
+        "images": [
+          {
+            "alt": "LEGO KSA",
+            "file": "LEGOKSA_LOGO.png"
+          }
+        ]
+      },
+      "screenshot": "screenshots/35.jpg"
+    },
+    {
+      "idx": 36,
+      "type": "landed",
+      "text": "Lands on home page \"LEGO® KSA CERTIFIED STORE\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "After this on home page it start with a banner Banner has a",
+      "screenshot": "screenshots/36.jpg"
+    },
+    {
+      "idx": 37,
+      "type": "click",
+      "text": "Click link \"Shop now\" near \"Build your dream ride\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "Buttons one is a shop now button",
+      "context": {
+        "text": "Shop now 25% Offer LEGO® KSA CERTIFIED STORE",
+        "images": [
+          {
+            "alt": "Desktop banner",
+            "file": "Hero_Banner_Web_EN_1.jpg"
+          },
+          {
+            "alt": "Mobile banner",
+            "file": "Hero_Banner_Mobile_EN_1.jpg"
+          }
+        ]
+      },
+      "screenshot": "screenshots/37.jpg"
+    },
+    {
+      "idx": 38,
+      "type": "landed",
+      "text": "Lands on category page \"2 FOR 25% OFF\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/lego-2-for-25off",
+      "screenshot": "screenshots/38.jpg"
+    },
+    {
+      "idx": 39,
+      "type": "click",
+      "text": "Click link \"store logo\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/lego-2-for-25off",
+      "context": {
+        "text": "",
+        "images": [
+          {
+            "alt": "LEGO KSA",
+            "file": "LEGOKSA_LOGO.png"
+          }
+        ]
+      },
+      "screenshot": "screenshots/39.jpg"
+    },
+    {
+      "idx": 40,
+      "type": "landed",
+      "text": "Lands on home page \"LEGO® KSA CERTIFIED STORE\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "screenshot": "screenshots/40.jpg"
+    },
+    {
+      "idx": 41,
+      "type": "click",
+      "text": "Click link \"25% Offer\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "context": {
+        "text": "Shop now 25% Offer LEGO® KSA CERTIFIED STORE",
+        "images": [
+          {
+            "alt": "Desktop banner",
+            "file": "Hero_Banner_Web_EN_1.jpg"
+          },
+          {
+            "alt": "Mobile banner",
+            "file": "Hero_Banner_Mobile_EN_1.jpg"
+          }
+        ]
+      },
+      "screenshot": "screenshots/41.jpg"
+    },
+    {
+      "idx": 42,
+      "type": "landed",
+      "text": "Lands on category page \"2 FOR 25% OFF\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/lego-2-for-25off",
+      "screenshot": "screenshots/42.jpg"
+    },
+    {
+      "idx": 43,
+      "type": "click",
+      "text": "Click link \"store logo\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/lego-2-for-25off",
+      "context": {
+        "text": "",
+        "images": [
+          {
+            "alt": "LEGO KSA",
+            "file": "LEGOKSA_LOGO.png"
+          }
+        ]
+      },
+      "screenshot": "screenshots/43.jpg"
+    },
+    {
+      "idx": 44,
+      "type": "landed",
+      "text": "Lands on home page \"LEGO® KSA CERTIFIED STORE\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "And 25% offer like a one or two buttons will be there oh no Manner We have to clicked over there and check it is redirecting in a proper page or not Again there adds up these are the some category like a new exclusive",
+      "screenshot": "screenshots/44.jpg"
+    },
+    {
+      "idx": 45,
+      "type": "shot",
+      "text": "Screenshot of the page at this moment",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "screenshot": "screenshots/45.jpg"
+    },
+    {
+      "idx": 46,
+      "type": "click",
+      "text": "Click link \"View All\" near \"Build your dream ride\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "New exclusive best of hard to find and vehicle and dislike then subsection is there like a vehicle see the vehicle beside this vehicle section view all button is there if we clicked on view all",
+      "context": {
+        "text": "Shop now 25% Offer LEGO® KSA CERTIFIED STORE New Exclusive Bestsellers Hard to find Vehicles Offers Vehicles View All Brick Friday Hard To Find Top Rated Customer Favorite Ford Model T ‎⃁‎ 559 PreOrder ADD TO WISH LIST Free With Any Purchas",
+        "images": [
+          {
+            "alt": "Desktop banner",
+            "file": "Hero_Banner_Web_EN_1.jpg"
+          },
+          {
+            "alt": "Mobile banner",
+            "file": "Hero_Banner_Mobile_EN_1.jpg"
+          },
+          {
+            "alt": "Desktop banner",
+            "file": "HB-Vehicles26-Desktop-V1.jpg"
+          },
+          {
+            "alt": "Mobile banner",
+            "file": "HB-Vehicles26-Mobile-V1.jpg"
+          }
+        ]
+      },
+      "screenshot": "screenshots/46.jpg"
+    },
+    {
+      "idx": 47,
+      "type": "landed",
+      "text": "Lands on category page \"VEHICLES\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/shop-by/interest/vehicles",
+      "screenshot": "screenshots/47.jpg"
+    },
+    {
+      "idx": 48,
+      "type": "click",
+      "text": "Click link \"store logo\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/shop-by/interest/vehicles",
+      "note": "It will landed on a vehicle category see okay",
+      "context": {
+        "text": "",
+        "images": [
+          {
+            "alt": "LEGO KSA",
+            "file": "LEGOKSA_LOGO.png"
+          }
+        ]
+      },
+      "screenshot": "screenshots/48.jpg"
+    },
+    {
+      "idx": 49,
+      "type": "landed",
+      "text": "Lands on home page \"LEGO® KSA CERTIFIED STORE\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "And same category has some items that is show under vehicle okay these are the some items Each item has a Left side",
+      "screenshot": "screenshots/49.jpg"
+    },
+    {
+      "idx": 50,
+      "type": "click",
+      "text": "Click link \"Add to Wish List\" near \"McLaren P1™\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "context": {
+        "text": "McLaren P1™ ‎⃁‎ 1,999 Add to Cart ADD TO WISH LIST",
+        "images": []
+      },
+      "screenshot": "screenshots/50.jpg"
+    },
+    {
+      "idx": 51,
+      "type": "click",
+      "text": "Click button \"Close\" near \"20/20\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "Wish list icon if user clicked it will it will added in a wish list Then below that the name is there uh item Uh photo And if any tags is available then tags are also there amount is showing",
+      "context": {
+        "text": "Wishlist is Full Your wishlist is full. You can save up to 20 products, so please remove one before adding another. Manage wishlist 20/20",
+        "images": []
+      },
+      "screenshot": "screenshots/51.jpg"
+    },
+    {
+      "idx": 52,
+      "type": "click",
+      "text": "Click element div.block.widget > div.block-content > div.products.products-grid > ol.product-items.widget-product-grid",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "Uh before a button there are two buttons add two card buttons Or pre-order button So both has a different meanings Ah below has the same feature test here also it I have four different features as well as shop now button if user clicked on either I don't know photo or a shop now",
+      "context": {
+        "text": "Brick Friday Hard To Find Top Rated Customer Favorite Ford Model T ‎⃁‎ 559 PreOrder ADD TO WISH LIST Free With Any Purchase Ferrari F2004 & Michael Schumacher ‎⃁‎ 389 Add to Cart ADD TO WISH LIST Free With Any Purchase Top Rated Customer Fa",
+        "images": [
+          {
+            "alt": "Ford Model T",
+            "file": "11376_p1.jpg"
+          },
+          {
+            "alt": "Ferrari F2004 & Michael Schumacher",
+            "file": "11375_p1.jpg"
+          },
+          {
+            "alt": "McLaren P1™",
+            "file": "42172_P1.jpg"
+          },
+          {
+            "alt": "Williams Racing FW14B & Nigel Mansell",
+            "file": "10353_P1.jpg"
+          }
+        ]
+      },
+      "screenshot": "screenshots/52.jpg"
+    },
+    {
+      "idx": 53,
+      "type": "shot",
+      "text": "Screenshot of the page at this moment",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "It will land it on a particular category page like below also here here it is also one Banner so the",
+      "screenshot": "screenshots/53.jpg"
+    },
+    {
+      "idx": 54,
+      "type": "shot",
+      "text": "Screenshot of the page at this moment",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "Uh 96 and something",
+      "screenshot": "screenshots/54.jpg"
+    },
+    {
+      "idx": 55,
+      "type": "click",
+      "text": "Click link \"Shop now\" near \"Saudi National day 96th offer\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "Okay so there also have a shop now button if we clicked it will it will land on",
+      "context": {
+        "text": "Saudi National day 96th offer Celebrate with building! Buy 2 sets and get 1 for Free! Limited time offer Shop now",
+        "images": []
+      },
+      "screenshot": "screenshots/55.jpg"
+    },
+    {
+      "idx": 56,
+      "type": "landed",
+      "text": "Lands on category page \"BUY 2 GET 1\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/buy-2-get-1-free",
+      "screenshot": "screenshots/56.jpg"
+    },
+    {
+      "idx": 57,
+      "type": "click",
+      "text": "Click link \"store logo\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/buy-2-get-1-free",
+      "note": "Ah different category like a bag by to get one okay",
+      "context": {
+        "text": "",
+        "images": [
+          {
+            "alt": "LEGO KSA",
+            "file": "LEGOKSA_LOGO.png"
+          }
+        ]
+      },
+      "screenshot": "screenshots/57.jpg"
+    },
+    {
+      "idx": 58,
+      "type": "landed",
+      "text": "Lands on home page \"LEGO® KSA CERTIFIED STORE\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "Like that below different section like a new sets",
+      "screenshot": "screenshots/58.jpg"
+    },
+    {
+      "idx": 59,
+      "type": "click",
+      "text": "Click link \"View All\" near \"New sets\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "context": {
+        "text": "Shop now 25% Offer LEGO® KSA CERTIFIED STORE New Exclusive Bestsellers Hard to find Vehicles Offers Vehicles View All Brick Friday Hard To Find Top Rated Customer Favorite Ford Model T ‎⃁‎ 559 PreOrder ADD TO WISH LIST Free With Any Purchas",
+        "images": [
+          {
+            "alt": "Desktop banner",
+            "file": "Hero_Banner_Web_EN_1.jpg"
+          },
+          {
+            "alt": "Mobile banner",
+            "file": "Hero_Banner_Mobile_EN_1.jpg"
+          },
+          {
+            "alt": "Desktop banner",
+            "file": "HB-Vehicles26-Desktop-V1.jpg"
+          },
+          {
+            "alt": "Mobile banner",
+            "file": "HB-Vehicles26-Mobile-V1.jpg"
+          }
+        ]
+      },
+      "screenshot": "screenshots/59.jpg"
+    },
+    {
+      "idx": 60,
+      "type": "landed",
+      "text": "Lands on category page \"NEW\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/new",
+      "note": "And view all button is there so when we clicked on view all it will land on",
+      "screenshot": "screenshots/60.jpg"
+    },
+    {
+      "idx": 61,
+      "type": "click",
+      "text": "Click link \"store logo\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/new",
+      "note": "A new category",
+      "context": {
+        "text": "",
+        "images": [
+          {
+            "alt": "LEGO KSA",
+            "file": "LEGOKSA_LOGO.png"
+          }
+        ]
+      },
+      "screenshot": "screenshots/61.jpg"
+    },
+    {
+      "idx": 62,
+      "type": "landed",
+      "text": "Lands on home page \"LEGO® KSA CERTIFIED STORE\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "So we have to check all the Ah redirections here As well as all the items are left scroll labor or not",
+      "screenshot": "screenshots/62.jpg"
+    },
+    {
+      "idx": 63,
+      "type": "click",
+      "text": "Click element div.products.products-grid > ol.product-items.widget-product-grid > li.product-item:nth-of-type(2) > div.product-item-info",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "context": {
+        "text": "New Nike Air Max 95 x LEGO® Set ‎⃁‎ 449 PreOrder ADD TO WISH LIST",
+        "images": [
+          {
+            "alt": "Nike Air Max 95 x LEGO® Set",
+            "file": "43025_p1.jpg"
+          }
+        ]
+      },
+      "screenshot": "screenshots/63.jpg"
+    },
+    {
+      "idx": 64,
+      "type": "click",
+      "text": "Click link \"Shop now\" near \"Speed, Precision, Passion.\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "Left to right buttons I have showing properly or not symbols are correct or not each Banner has one button that it is",
+      "context": {
+        "text": "Speed, Precision, Passion. Bring the thrill of the track home with LEGO® F1. Build your ultimate racing machine, piece by piece. Shop now",
+        "images": []
+      },
+      "screenshot": "screenshots/64.jpg"
+    },
+    {
+      "idx": 65,
+      "type": "landed",
+      "text": "Lands on category page \"Formula 1®\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/shop-by/interest/f1",
+      "screenshot": "screenshots/65.jpg"
+    },
+    {
+      "idx": 66,
+      "type": "click",
+      "text": "Click link \"store logo\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/shop-by/interest/f1",
+      "context": {
+        "text": "",
+        "images": [
+          {
+            "alt": "LEGO KSA",
+            "file": "LEGOKSA_LOGO.png"
+          }
+        ]
+      },
+      "screenshot": "screenshots/66.jpg"
+    },
+    {
+      "idx": 67,
+      "type": "landed",
+      "text": "Lands on home page \"LEGO® KSA CERTIFIED STORE\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "Uh redirecting in a correct Oh category page or not that we have to check Ah we checked all the Buttons scroll right side left side scrolling correct or not each banner has button again that all things we have to check Ah in the left in the below read all about it it a new section",
+      "screenshot": "screenshots/67.jpg"
+    },
+    {
+      "idx": 68,
+      "type": "click",
+      "text": "Click button \"Next articles\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "Ah right it just created it is not a full Leaf developed feature okay",
+      "context": {
+        "text": "Read All About It View all articles ‹ › A Parent's Guide to Choosing the Best Toys for Kids For parents, choosing toys isn't just about keeping little hands busy. It's about creating special moments to co-play, connect, or even to enjoy a q",
+        "images": [
+          {
+            "alt": "A Parent's Guide to Choosing the Best Toys for Kids",
+            "file": "213849857_1_.jpg"
+          },
+          {
+            "alt": "DIY LEGO® Travel Stations",
+            "file": "11203_P1.jpg"
+          },
+          {
+            "alt": "Choosing Your First LEGO® Set: A Beginners Guide",
+            "file": "11040_P1.jpg"
+          },
+          {
+            "alt": "The Power of Play: How LEGO® Duplo Supports Early Childhood Development",
+            "file": "215385258_1_.jpg"
+          }
+        ]
+      },
+      "screenshot": "screenshots/68.jpg"
+    },
+    {
+      "idx": 69,
+      "type": "click",
+      "text": "Click button \"Previous articles\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "So it is a small feature and below",
+      "context": {
+        "text": "Read All About It View all articles ‹ › A Parent's Guide to Choosing the Best Toys for Kids For parents, choosing toys isn't just about keeping little hands busy. It's about creating special moments to co-play, connect, or even to enjoy a q",
+        "images": [
+          {
+            "alt": "A Parent's Guide to Choosing the Best Toys for Kids",
+            "file": "213849857_1_.jpg"
+          },
+          {
+            "alt": "DIY LEGO® Travel Stations",
+            "file": "11203_P1.jpg"
+          },
+          {
+            "alt": "Choosing Your First LEGO® Set: A Beginners Guide",
+            "file": "11040_P1.jpg"
+          },
+          {
+            "alt": "The Power of Play: How LEGO® Duplo Supports Early Childhood Development",
+            "file": "215385258_1_.jpg"
+          }
+        ]
+      },
+      "screenshot": "screenshots/69.jpg"
+    },
+    {
+      "idx": 70,
+      "type": "click",
+      "text": "Click link \"Find a Lego store\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "context": {
+        "text": "FIND A LEGO STORE",
+        "images": [
+          {
+            "alt": "footer logo",
+            "file": "brand-lego.svg"
+          }
+        ]
+      },
+      "screenshot": "screenshots/70.jpg"
+    },
+    {
+      "idx": 71,
+      "type": "landed",
+      "text": "Lands on page \"LEGO KSA Stores\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/store-locator/",
+      "note": "There are different CMS pages okay find the Lego store we have to just click it will land it on a store locator page where left side Different stores are there and right side it shows the Map inside this map okay We have to check why it is Okay then",
+      "screenshot": "screenshots/71.jpg"
+    },
+    {
+      "idx": 72,
+      "type": "click",
+      "text": "Click link \"About Us\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "context": {
+        "text": "About Us FAQ Store Locator Delivery Information",
+        "images": []
+      },
+      "screenshot": "screenshots/72.jpg"
+    },
+    {
+      "idx": 73,
+      "type": "landed",
+      "text": "Lands on page \"About Us\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/about-us",
+      "note": "About us page",
+      "screenshot": "screenshots/73.jpg"
+    },
+    {
+      "idx": 74,
+      "type": "click",
+      "text": "Click link \"FAQ\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/about-us",
+      "note": "Then FAQ Pages",
+      "context": {
+        "text": "About Us FAQ Store Locator Delivery Information",
+        "images": []
+      },
+      "screenshot": "screenshots/74.jpg"
+    },
+    {
+      "idx": 75,
+      "type": "landed",
+      "text": "Lands on page \"FAQ\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/faq",
+      "screenshot": "screenshots/75.jpg"
+    },
+    {
+      "idx": 76,
+      "type": "check",
+      "text": "Tick checkbox \"Where do you deliver?\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/faq",
+      "screenshot": "screenshots/76.jpg"
+    },
+    {
+      "idx": 77,
+      "type": "check",
+      "text": "Tick checkbox \"Do you deliver internationally?\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/faq",
+      "screenshot": "screenshots/77.jpg"
+    },
+    {
+      "idx": 78,
+      "type": "check",
+      "text": "Tick checkbox \"Can I track my order?\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/faq",
+      "screenshot": "screenshots/78.jpg"
+    },
+    {
+      "idx": 79,
+      "type": "check",
+      "text": "Tick checkbox \"Do you have stores where I can try the items?\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/faq",
+      "note": "See in the epic you when user clicked on any question it will show the answer of that question okay",
+      "screenshot": "screenshots/79.jpg"
+    },
+    {
+      "idx": 80,
+      "type": "click",
+      "text": "Click link \"Store Locator\" near \"About Us\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/faq",
+      "context": {
+        "text": "About Us FAQ Store Locator Delivery Information",
+        "images": []
+      },
+      "screenshot": "screenshots/80.jpg"
+    },
+    {
+      "idx": 81,
+      "type": "landed",
+      "text": "Lands on page \"LEGO KSA Stores\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/store-locator/",
+      "note": "Then store locator again And maybe some loading option is there",
+      "screenshot": "screenshots/81.jpg"
+    },
+    {
+      "idx": 82,
+      "type": "click",
+      "text": "Click link \"Delivery Information\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/faq",
+      "context": {
+        "text": "About Us FAQ Store Locator Delivery Information",
+        "images": []
+      },
+      "screenshot": "screenshots/82.jpg"
+    },
+    {
+      "idx": 83,
+      "type": "landed",
+      "text": "Lands on page \"Delivery Information\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/delivery-information",
+      "note": "Then delivery information page",
+      "screenshot": "screenshots/83.jpg"
+    },
+    {
+      "idx": 84,
+      "type": "click",
+      "text": "Click link \"Term & Conditions\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/delivery-information",
+      "context": {
+        "text": "FIND A LEGO STORE Google Store Apple Store ABOUT LEGO About Us FAQ Store Locator Delivery Information LEGAL Term & Conditions Privacy Policy SUPPORT Contact Us Stay updated with the latest offers, LEGO sets and in-store events Sign Up for O",
+        "images": [
+          {
+            "alt": "footer logo",
+            "file": "brand-lego.svg"
+          }
+        ]
+      },
+      "screenshot": "screenshots/84.jpg"
+    },
+    {
+      "idx": 85,
+      "type": "landed",
+      "text": "Lands on page \"Terms & Conditions\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/terms-conditions",
+      "note": "Then legal terms and condition page",
+      "screenshot": "screenshots/85.jpg"
+    },
+    {
+      "idx": 86,
+      "type": "click",
+      "text": "Click link \"Privacy Policy\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/terms-conditions",
+      "context": {
+        "text": "FIND A LEGO STORE Google Store Apple Store ABOUT LEGO About Us FAQ Store Locator Delivery Information LEGAL Term & Conditions Privacy Policy SUPPORT Contact Us Stay updated with the latest offers, LEGO sets and in-store events Sign Up for O",
+        "images": [
+          {
+            "alt": "footer logo",
+            "file": "brand-lego.svg"
+          }
+        ]
+      },
+      "screenshot": "screenshots/86.jpg"
+    },
+    {
+      "idx": 87,
+      "type": "landed",
+      "text": "Lands on page \"Privacy Policy\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/privacy-policy",
+      "note": "Privacy policy page",
+      "screenshot": "screenshots/87.jpg"
+    },
+    {
+      "idx": 88,
+      "type": "click",
+      "text": "Click link \"Contact Us\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/privacy-policy",
+      "context": {
+        "text": "FIND A LEGO STORE Google Store Apple Store ABOUT LEGO About Us FAQ Store Locator Delivery Information LEGAL Term & Conditions Privacy Policy SUPPORT Contact Us Stay updated with the latest offers, LEGO sets and in-store events Sign Up for O",
+        "images": [
+          {
+            "alt": "footer logo",
+            "file": "brand-lego.svg"
+          }
+        ]
+      },
+      "screenshot": "screenshots/88.jpg"
+    },
+    {
+      "idx": 89,
+      "type": "landed",
+      "text": "Lands on page \"Contact Us\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/contact",
+      "note": "Contact us",
+      "screenshot": "screenshots/89.jpg"
+    },
+    {
+      "idx": 90,
+      "type": "click",
+      "text": "Click textbox \"Name\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/contact",
+      "note": "Okay here in the contact there's a",
+      "screenshot": "screenshots/90.jpg"
+    },
+    {
+      "idx": 91,
+      "type": "click",
+      "text": "Click textbox \"Email\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/contact",
+      "screenshot": "screenshots/91.jpg"
+    },
+    {
+      "idx": 92,
+      "type": "click",
+      "text": "Click textbox \"Phone Number\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/contact",
+      "screenshot": "screenshots/92.jpg"
+    },
+    {
+      "idx": 93,
+      "type": "click",
+      "text": "Click textbox \"What’s on your mind?\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/contact",
+      "note": "Then email phone number and whatever message and then we have to just click on submit it will submit things okay",
+      "screenshot": "screenshots/93.jpg"
+    },
+    {
+      "idx": 94,
+      "type": "click",
+      "text": "Click link \"store logo\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/contact",
+      "context": {
+        "text": "",
+        "images": [
+          {
+            "alt": "LEGO KSA",
+            "file": "LEGOKSA_LOGO.png"
+          }
+        ]
+      },
+      "screenshot": "screenshots/94.jpg"
+    },
+    {
+      "idx": 95,
+      "type": "landed",
+      "text": "Lands on home page \"LEGO® KSA CERTIFIED STORE\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "So that way all the CMS Pages it's completed then Uh if user wanted to subscribe",
+      "screenshot": "screenshots/95.jpg"
+    },
+    {
+      "idx": 96,
+      "type": "click",
+      "text": "Click textbox \"Sign Up for Our Newsletter:\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "Uh means he if we put the mail",
+      "screenshot": "screenshots/96.jpg"
+    },
+    {
+      "idx": 97,
+      "type": "click",
+      "text": "Click button \"Subscribe\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "Id And subscribe it will get all the offers and all the things okay Okay the message is also come aside thank you for",
+      "context": {
+        "text": "Stay updated with the latest offers, LEGO sets and in-store events Sign Up for Our Newsletter: Subscribe",
+        "images": []
+      },
+      "screenshot": "screenshots/97.jpg"
+    },
+    {
+      "idx": 98,
+      "type": "shot",
+      "text": "Screenshot of the page at this moment",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "note": "Okay then Uh there are different uh Twitter then insta Facebook and YouTube URLs up there okay On Google Play button is there Apple Store also there it will redirect it correctly or not that we have to check to okay So this is the full Home page guide",
+      "screenshot": "screenshots/98.jpg"
+    },
+    {
+      "idx": 99,
+      "type": "click",
+      "text": "Click link \"العربية\"",
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "context": {
+        "text": "LEGO® CERTIFIED STORE العربية Previous Get 10% off on your first LEGO app order use code: APP10 Free delivery when you spend SAR 250Read More Get 10% off on your first LEGO app order use code: APP10 Free delivery when you spend SAR 250Read ",
+        "images": [
+          {
+            "alt": "",
+            "file": "404.png"
+          },
+          {
+            "alt": "",
+            "file": "404.png"
+          },
+          {
+            "alt": "",
+            "file": "404.png"
+          },
+          {
+            "alt": "",
+            "file": "404.png"
+          }
+        ]
+      },
+      "screenshot": "screenshots/99.jpg"
+    },
+    {
+      "idx": 100,
+      "type": "landed",
+      "text": "Lands on home page \"متجر LEGO® المعتمد في السعودية\"",
+      "url": "https://elegoqa.me-retail.com/saudi-ar/",
+      "note": "Ah yes of course all the features are also available in the Arabic language as well same way Okay so all the checks we have to do in a Arabic as well",
+      "screenshot": "screenshots/100.jpg"
+    }
+  ],
+  "transcript": [
+    {
+      "atMs": 9799,
+      "text": "Okay so this is the home page of a QA environment",
+      "stepIdx": 1
+    },
+    {
+      "atMs": 28809,
+      "text": "Uh in the left side it is showing the Lego certified store okay then beside this the language is there uh if we want this whole website it's converted into two different languages one is English and another is Arabic if we clicked on Arabic language word",
+      "stepIdx": 2
+    },
+    {
+      "atMs": 41780,
+      "text": "The whole website will converted into a Arabic language okay and if a user wanted to see the website in English so he just wanted to click on a English word",
+      "stepIdx": 4
+    },
+    {
+      "atMs": 48295,
+      "text": "Okay",
+      "stepIdx": 5
+    },
+    {
+      "atMs": 49792,
+      "text": "Then",
+      "stepIdx": 5
+    },
+    {
+      "atMs": 67913,
+      "text": "In the left side it shows the left side top side it shows the Lego icon okay logo of a website then beside this three categories are there shop by exclusive and new",
+      "stepIdx": 5
+    },
+    {
+      "atMs": 68997,
+      "text": "Okay",
+      "stepIdx": 5
+    },
+    {
+      "atMs": 77896,
+      "text": "If I clicked on Shopify it shows the subcategory as a theme interest age",
+      "stepIdx": 6
+    },
+    {
+      "atMs": 92202,
+      "text": "Price Lego merchandise of oceans and different days if uh if any user can click like a on a theme I clicked so it will shows the different",
+      "stepIdx": 7
+    },
+    {
+      "atMs": 97997,
+      "text": "Subcategories as well okay and user if clicked on any of the",
+      "stepIdx": 7
+    },
+    {
+      "atMs": 101682,
+      "text": "Sub category like architecture",
+      "stepIdx": 8
+    },
+    {
+      "atMs": 120195,
+      "text": "It will ended on a product listing page or a category page okay so this is the architecture category page again he wanted to go to home you just have to click on a left side",
+      "stepIdx": 9
+    },
+    {
+      "atMs": 121588,
+      "text": "Uh Lego",
+      "stepIdx": 9
+    },
+    {
+      "atMs": 124464,
+      "text": "Uh logo",
+      "stepIdx": 10
+    },
+    {
+      "atMs": 130785,
+      "text": "So we come uh to the",
+      "stepIdx": 11
+    },
+    {
+      "atMs": 140805,
+      "text": "Homepage exclusion new at the category in inside the exclusion you there is no any subcategory okay",
+      "stepIdx": 11
+    },
+    {
+      "atMs": 145689,
+      "text": "So next is search",
+      "stepIdx": 11
+    },
+    {
+      "atMs": 148490,
+      "text": "When I clicked on search icon",
+      "stepIdx": 12
+    },
+    {
+      "atMs": 153281,
+      "text": "It opens the search field where we can add",
+      "stepIdx": 12
+    },
+    {
+      "atMs": 155992,
+      "text": "Either a text",
+      "stepIdx": 12
+    },
+    {
+      "atMs": 167489,
+      "text": "Sq ID so tax minimum 3 text we require to add if we add two letters it",
+      "stepIdx": 12
+    },
+    {
+      "atMs": 172498,
+      "text": "Uh search anything we required to at least add three characters",
+      "stepIdx": 12
+    },
+    {
+      "atMs": 181180,
+      "text": "Okay then see the I added three character bum then only it is searching",
+      "stepIdx": 12
+    },
+    {
+      "atMs": 186483,
+      "text": "Four one six",
+      "stepIdx": 12
+    },
+    {
+      "atMs": 190776,
+      "text": "C416 I added this",
+      "stepIdx": 12
+    },
+    {
+      "atMs": 196806,
+      "text": "Skuid each item has a SQL ID of a 5-digit 5 or more",
+      "stepIdx": 12
+    },
+    {
+      "atMs": 209713,
+      "text": "So I at least we can add three digits then only it will search okay and it also search given some suggestions like a below search for it is showing",
+      "stepIdx": 12
+    },
+    {
+      "atMs": 216516,
+      "text": "Four one six nine seven so if if any user clicked over there it will open that particular right",
+      "stepIdx": 13
+    },
+    {
+      "atMs": 217709,
+      "text": "Okay",
+      "stepIdx": 13
+    },
+    {
+      "atMs": 220179,
+      "text": "So that particular item it is open",
+      "stepIdx": 14
+    },
+    {
+      "atMs": 223183,
+      "text": "Again we are going to home",
+      "stepIdx": 16
+    },
+    {
+      "atMs": 228087,
+      "text": "Then beside this search icon",
+      "stepIdx": 16
+    },
+    {
+      "atMs": 233282,
+      "text": "It has a yes yes of course in a search",
+      "stepIdx": 17
+    },
+    {
+      "atMs": 234988,
+      "text": "If",
+      "stepIdx": 17
+    },
+    {
+      "atMs": 237498,
+      "text": "Add any letters",
+      "stepIdx": 17
+    },
+    {
+      "atMs": 245288,
+      "text": "At right side of this letter it is a cross symbol icon is there for clear field",
+      "stepIdx": 17
+    },
+    {
+      "atMs": 249187,
+      "text": "When user clicked on it it will clear the",
+      "stepIdx": 18
+    },
+    {
+      "atMs": 250574,
+      "text": "Fields",
+      "stepIdx": 18
+    },
+    {
+      "atMs": 254002,
+      "text": "Then next beside this search",
+      "stepIdx": 18
+    },
+    {
+      "atMs": 256079,
+      "text": "It shows the",
+      "stepIdx": 18
+    },
+    {
+      "atMs": 262696,
+      "text": "Heart symbol which is a favorite okay I clicked on heart symbol",
+      "stepIdx": 20
+    },
+    {
+      "atMs": 267894,
+      "text": "Which is a wish list okay it will directly land it on a wishlist page",
+      "stepIdx": 20
+    },
+    {
+      "atMs": 272381,
+      "text": "Beside this wish list it is a cart icon",
+      "stepIdx": 21
+    },
+    {
+      "atMs": 277784,
+      "text": "So a mini card it is opening okay mini card is opening so",
+      "stepIdx": 21
+    },
+    {
+      "atMs": 282992,
+      "text": "And above icon",
+      "stepIdx": 22
+    },
+    {
+      "atMs": 294500,
+      "text": "About the card icon it shows the user login or not okay so here here it is uh not any logging",
+      "stepIdx": 24
+    },
+    {
+      "atMs": 297793,
+      "text": "You just log out",
+      "stepIdx": 25
+    },
+    {
+      "atMs": 303290,
+      "text": "And you are signing required again we have to click code same icon",
+      "stepIdx": 25
+    },
+    {
+      "atMs": 308251,
+      "text": "So it will landed on",
+      "stepIdx": 27
+    },
+    {
+      "atMs": 312688,
+      "text": "Login page",
+      "stepIdx": 27
+    },
+    {
+      "atMs": 318482,
+      "text": "Uh we have to put email address and password and clicked on sign in",
+      "stepIdx": 30
+    },
+    {
+      "atMs": 321574,
+      "text": "So it will sign in okay",
+      "stepIdx": 31
+    },
+    {
+      "atMs": 328176,
+      "text": "After sign in if we click on Same on the type account and clicked on my account",
+      "stepIdx": 32
+    },
+    {
+      "atMs": 336512,
+      "text": "It moves to the my account page",
+      "stepIdx": 35
+    },
+    {
+      "atMs": 347117,
+      "text": "After this on home page it start with a banner Banner has a",
+      "stepIdx": 36
+    },
+    {
+      "atMs": 350681,
+      "text": "Buttons one is a shop now button",
+      "stepIdx": 37
+    },
+    {
+      "atMs": 362292,
+      "text": "And 25% offer like a one or two buttons will be there oh no",
+      "stepIdx": 44
+    },
+    {
+      "atMs": 364367,
+      "text": "Manner",
+      "stepIdx": 44
+    },
+    {
+      "atMs": 372691,
+      "text": "We have to clicked over there and check it is redirecting in a proper page or not",
+      "stepIdx": 44
+    },
+    {
+      "atMs": 379788,
+      "text": "Again there adds up these are the some category like a new exclusive",
+      "stepIdx": 44
+    },
+    {
+      "atMs": 400644,
+      "text": "New exclusive best of hard to find and vehicle and dislike then subsection is there like a vehicle see the vehicle beside this vehicle section view all button is there if we clicked on view all",
+      "stepIdx": 46
+    },
+    {
+      "atMs": 406983,
+      "text": "It will landed on a vehicle category see okay",
+      "stepIdx": 48
+    },
+    {
+      "atMs": 415992,
+      "text": "And same category has some items that is show under vehicle okay these are the some items",
+      "stepIdx": 49
+    },
+    {
+      "atMs": 418412,
+      "text": "Each item has a",
+      "stepIdx": 49
+    },
+    {
+      "atMs": 421083,
+      "text": "Left side",
+      "stepIdx": 49
+    },
+    {
+      "atMs": 428078,
+      "text": "Wish list icon if user clicked it will it will added in a wish list",
+      "stepIdx": 51
+    },
+    {
+      "atMs": 434173,
+      "text": "Then below that the name is there uh item",
+      "stepIdx": 51
+    },
+    {
+      "atMs": 436785,
+      "text": "Uh photo",
+      "stepIdx": 51
+    },
+    {
+      "atMs": 443083,
+      "text": "And if any tags is available then tags are also there amount is showing",
+      "stepIdx": 51
+    },
+    {
+      "atMs": 448598,
+      "text": "Uh before a button there are two buttons add two card buttons",
+      "stepIdx": 52
+    },
+    {
+      "atMs": 452089,
+      "text": "Or pre-order button",
+      "stepIdx": 52
+    },
+    {
+      "atMs": 456713,
+      "text": "So both has a different meanings",
+      "stepIdx": 52
+    },
+    {
+      "atMs": 461188,
+      "text": "Ah below has the same feature test here also it",
+      "stepIdx": 52
+    },
+    {
+      "atMs": 467792,
+      "text": "I have four different features as well as shop now button if user clicked on either",
+      "stepIdx": 52
+    },
+    {
+      "atMs": 472697,
+      "text": "I don't know photo or a shop now",
+      "stepIdx": 52
+    },
+    {
+      "atMs": 488107,
+      "text": "It will land it on a particular category page like below also here here it is also one Banner so the",
+      "stepIdx": 53
+    },
+    {
+      "atMs": 490890,
+      "text": "Uh 96 and something",
+      "stepIdx": 54
+    },
+    {
+      "atMs": 498199,
+      "text": "Okay so there also have a shop now button if we clicked it will it will land on",
+      "stepIdx": 55
+    },
+    {
+      "atMs": 502234,
+      "text": "Ah different category like a bag by to get one okay",
+      "stepIdx": 57
+    },
+    {
+      "atMs": 509206,
+      "text": "Like that below different section like a new sets",
+      "stepIdx": 58
+    },
+    {
+      "atMs": 514224,
+      "text": "And view all button is there so when we clicked on view all it will land on",
+      "stepIdx": 60
+    },
+    {
+      "atMs": 516373,
+      "text": "A new category",
+      "stepIdx": 61
+    },
+    {
+      "atMs": 518599,
+      "text": "So we have to check all the",
+      "stepIdx": 62
+    },
+    {
+      "atMs": 521290,
+      "text": "Ah redirections here",
+      "stepIdx": 62
+    },
+    {
+      "atMs": 527600,
+      "text": "As well as all the items are left scroll labor or not",
+      "stepIdx": 62
+    },
+    {
+      "atMs": 537081,
+      "text": "Left to right buttons I have showing properly or not symbols are correct or not each Banner has one button that it is",
+      "stepIdx": 64
+    },
+    {
+      "atMs": 541347,
+      "text": "Uh redirecting in a correct",
+      "stepIdx": 67
+    },
+    {
+      "atMs": 545588,
+      "text": "Oh category page or not that we have to check",
+      "stepIdx": 67
+    },
+    {
+      "atMs": 548602,
+      "text": "Ah we checked all the",
+      "stepIdx": 67
+    },
+    {
+      "atMs": 560079,
+      "text": "Buttons scroll right side left side scrolling correct or not each banner has button again that all things we have to check",
+      "stepIdx": 67
+    },
+    {
+      "atMs": 565489,
+      "text": "Ah in the left in the below read all about it it a new section",
+      "stepIdx": 67
+    },
+    {
+      "atMs": 573154,
+      "text": "Ah right it just created it is not a full Leaf developed feature okay",
+      "stepIdx": 68
+    },
+    {
+      "atMs": 576985,
+      "text": "So it is a small feature and below",
+      "stepIdx": 69
+    },
+    {
+      "atMs": 591485,
+      "text": "There are different CMS pages okay find the Lego store we have to just click it will land it on a store locator page where left side",
+      "stepIdx": 71
+    },
+    {
+      "atMs": 595212,
+      "text": "Different stores are there and right side it shows the",
+      "stepIdx": 71
+    },
+    {
+      "atMs": 599805,
+      "text": "Map inside this map okay",
+      "stepIdx": 71
+    },
+    {
+      "atMs": 611278,
+      "text": "We have to check why it is",
+      "stepIdx": 71
+    },
+    {
+      "atMs": 621769,
+      "text": "Okay then",
+      "stepIdx": 71
+    },
+    {
+      "atMs": 623797,
+      "text": "About us page",
+      "stepIdx": 73
+    },
+    {
+      "atMs": 627382,
+      "text": "Then FAQ Pages",
+      "stepIdx": 74
+    },
+    {
+      "atMs": 637826,
+      "text": "See in the epic you when user clicked on any question it will show the answer of that question okay",
+      "stepIdx": 79
+    },
+    {
+      "atMs": 641489,
+      "text": "Then store locator again",
+      "stepIdx": 81
+    },
+    {
+      "atMs": 647403,
+      "text": "And maybe some loading option is there",
+      "stepIdx": 81
+    },
+    {
+      "atMs": 651381,
+      "text": "Then delivery information page",
+      "stepIdx": 83
+    },
+    {
+      "atMs": 656978,
+      "text": "Then legal terms and condition page",
+      "stepIdx": 85
+    },
+    {
+      "atMs": 664984,
+      "text": "Privacy policy page",
+      "stepIdx": 87
+    },
+    {
+      "atMs": 670281,
+      "text": "Contact us",
+      "stepIdx": 89
+    },
+    {
+      "atMs": 675436,
+      "text": "Okay here in the contact there's a",
+      "stepIdx": 90
+    },
+    {
+      "atMs": 685031,
+      "text": "Then email phone number and whatever message and then we have to just click on submit it will submit things okay",
+      "stepIdx": 93
+    },
+    {
+      "atMs": 693702,
+      "text": "So that way all the CMS Pages it's completed then",
+      "stepIdx": 95
+    },
+    {
+      "atMs": 697402,
+      "text": "Uh if user wanted to subscribe",
+      "stepIdx": 95
+    },
+    {
+      "atMs": 704879,
+      "text": "Uh means he if we put the mail",
+      "stepIdx": 96
+    },
+    {
+      "atMs": 712992,
+      "text": "Id And subscribe it will get all the offers and all the things okay",
+      "stepIdx": 97
+    },
+    {
+      "atMs": 720393,
+      "text": "Okay the message is also come aside thank you for",
+      "stepIdx": 97
+    },
+    {
+      "atMs": 729699,
+      "text": "Okay then",
+      "stepIdx": 98
+    },
+    {
+      "atMs": 739599,
+      "text": "Uh there are different uh Twitter then insta Facebook and YouTube URLs up there okay",
+      "stepIdx": 98
+    },
+    {
+      "atMs": 747989,
+      "text": "On Google Play button is there Apple Store also there it will redirect it correctly or not that we have to check to okay",
+      "stepIdx": 98
+    },
+    {
+      "atMs": 750198,
+      "text": "So this is the full",
+      "stepIdx": 98
+    },
+    {
+      "atMs": 752090,
+      "text": "Home page guide",
+      "stepIdx": 98
+    },
+    {
+      "atMs": 761382,
+      "text": "Ah yes of course all the features are also available in the Arabic language as well same way",
+      "stepIdx": 100
+    },
+    {
+      "atMs": 767606,
+      "text": "Okay so all the checks we have to do in a Arabic as well",
+      "stepIdx": 100
+    }
+  ],
+  "pageFacts": [
+    {
+      "url": "https://elegoqa.me-retail.com/saudi-en/shop-by/themes/lego-architecture",
+      "title": "Architecture Gifts and Toys | Official LEGO® Shop KSA",
+      "kind": "category",
+      "heading": "Architecture",
+      "links": [
+        {
+          "text": "Home",
+          "href": "/saudi-en/"
+        },
+        {
+          "text": "Shop by",
+          "href": "/saudi-en/shop-by"
+        },
+        {
+          "text": "Themes",
+          "href": "/saudi-en/shop-by/themes"
+        },
+        {
+          "text": "Trevi Fountain",
+          "href": "/saudi-en/trevi-fountain-21062"
+        },
+        {
+          "text": "Add to Cart",
+          "href": "(button)"
+        },
+        {
+          "text": "Add to Wish List",
+          "href": "void(0)"
+        },
+        {
+          "text": "Notre-Dame de Paris",
+          "href": "/saudi-en/notre-dame-de-paris-21061"
+        },
+        {
+          "text": "Great Pyramid of Giza",
+          "href": "/saudi-en/great-pyramid-of-giza-21058"
+        },
+        {
+          "text": "Neuschwanstein Castle",
+          "href": "/saudi-en/neuschwanstein-castle-21063"
+        },
+        {
+          "text": "Out of Stock Online",
+          "href": "(button)"
+        },
+        {
+          "text": "Paris – City of Love",
+          "href": "/saudi-en/paris-city-of-love-21064"
+        },
+        {
+          "text": "Notify me",
+          "href": ";"
+        },
+        {
+          "text": "Himeji Castle",
+          "href": "/saudi-en/himeji-castle-21060"
+        },
+        {
+          "text": "Singapore",
+          "href": "/saudi-en/singapore-21057"
+        },
+        {
+          "text": "Taj Mahal",
+          "href": "/saudi-en/taj-mahal-21056"
+        },
+        {
+          "text": "Paris",
+          "href": "/saudi-en/paris-21044"
+        },
+        {
+          "text": "Statue of Liberty",
+          "href": "/saudi-en/statue-of-liberty-21042"
+        },
+        {
+          "text": "New York City",
+          "href": "/saudi-en/new-york-city-21028"
+        },
+        {
+          "text": "Adults Welcome 1",
+          "href": "/saudi-en/shop-by/themes/lego-architecture"
+        },
+        {
+          "text": "In Stock Online 3",
+          "href": "/saudi-en/shop-by/themes/lego-architecture"
+        },
+        {
+          "text": "12+ 2",
+          "href": "/saudi-en/shop-by/themes/lego-architecture"
+        },
+        {
+          "text": "16+ 1",
+          "href": "/saudi-en/shop-by/themes/lego-architecture"
+        },
+        {
+          "text": "18+ 8",
+          "href": "/saudi-en/shop-by/themes/lego-architecture"
+        }
+      ],
+      "images": [
+        {
+          "alt": "Architecture",
+          "file": "architecture-logo_1.png"
+        },
+        {
+          "alt": "Trevi Fountain",
+          "file": "21062_P1.jpg"
+        },
+        {
+          "alt": "Notre-Dame de Paris",
+          "file": "21061_P1.jpg"
+        },
+        {
+          "alt": "Great Pyramid of Giza",
+          "file": "21058_P1.jpg"
+        },
+        {
+          "alt": "Neuschwanstein Castle",
+          "file": "21063_P1.jpg"
+        },
+        {
+          "alt": "Paris – City of Love",
+          "file": "21064_P1.jpg"
+        },
+        {
+          "alt": "Himeji Castle",
+          "file": "21060_P1.jpg"
+        },
+        {
+          "alt": "Singapore",
+          "file": "21057_P1.jpg"
+        },
+        {
+          "alt": "Taj Mahal",
+          "file": "21056_P1.jpg"
+        },
+        {
+          "alt": "Paris",
+          "file": "213849595_1_.jpg"
+        },
+        {
+          "alt": "Statue of Liberty",
+          "file": "21042_P1.jpg"
+        },
+        {
+          "alt": "New York City",
+          "file": "21028_P1.jpg"
+        }
+      ],
+      "productCount": 11,
+      "products": [
+        "Trevi Fountain",
+        "Notre-Dame de Paris",
+        "Great Pyramid of Giza",
+        "Neuschwanstein Castle",
+        "Paris – City of Love",
+        "Himeji Castle",
+        "Singapore",
+        "Taj Mahal",
+        "Paris",
+        "Statue of Liberty",
+        "New York City"
+      ]
+    },
+    {
+      "url": "https://elegoqa.me-retail.com/saudi-en/turtle-protection-vehicle-41697",
+      "title": "Turtle Protection Vehicle 41697 | Buy online at the Official LEGO® Shop KSA",
+      "kind": "product",
+      "heading": "Turtle Protection Vehicle",
+      "links": [
+        {
+          "text": "Skip to the end of the images gallery",
+          "href": "/saudi-en/turtle-protection-vehicle-41697"
+        },
+        {
+          "text": "Skip to the beginning of the images gallery",
+          "href": "/saudi-en/turtle-protection-vehicle-41697"
+        },
+        {
+          "text": "Learn More",
+          "href": "/saudi-en/themes/botanical-collection"
+        },
+        {
+          "text": "Notify me",
+          "href": "/saudi-en/productalert/add/stock/product_id/1433/uenc/aHR0cHM6Ly9lbGVnb3FhLm1lLXJldGFpbC5jb20vc2F1ZGktZW4vdHVydGxlLXByb3RlY3Rpb24tdmVoaWNsZS00MTY5Nw%2C%2C/"
+        },
+        {
+          "text": "Add to Wish List",
+          "href": "void(0)"
+        },
+        {
+          "text": "Deliveries and Returns",
+          "href": "/saudi-en/delivery-information"
+        },
+        {
+          "text": "Death Star™",
+          "href": "/saudi-en/death-star-75419"
+        },
+        {
+          "text": "PreOrder",
+          "href": "(button)"
+        },
+        {
+          "text": "ADD TO WISH LIST",
+          "href": "void(0)"
+        },
+        {
+          "text": "Millennium Falcon™",
+          "href": "/saudi-en/millennium-falcon-75192"
+        },
+        {
+          "text": "Add to Cart",
+          "href": "(button)"
+        },
+        {
+          "text": "Eiffel Tower",
+          "href": "/saudi-en/eiffel-tower-10307"
+        },
+        {
+          "text": "Venator-Class Republic Attack Cruiser",
+          "href": "/saudi-en/venator-class-republic-attack-cruiser-75367"
+        },
+        {
+          "text": "Hogwarts™ Castle",
+          "href": "/saudi-en/hogwarts-castle-71043"
+        },
+        {
+          "text": "Jabba's Sail Barge™",
+          "href": "/saudi-en/jabbas-sail-barge-75397"
+        },
+        {
+          "text": "Gringotts™ Wizarding Bank – Collectors' Edition",
+          "href": "/saudi-en/gringotts-wizarding-bank-collectors-edition-76417"
+        },
+        {
+          "text": "McLaren P1™",
+          "href": "/saudi-en/mclaren-p1-42172"
+        },
+        {
+          "text": "Tropical Aquarium",
+          "href": "/saudi-en/tropical-aquarium-10366"
+        },
+        {
+          "text": "The Lord of the Rings: Rivendell™",
+          "href": "/saudi-en/the-lord-of-the-rings-rivendell-10316"
+        }
+      ],
+      "images": [
+        {
+          "alt": "main product photo",
+          "file": "216146249_1_.jpg"
+        },
+        {
+          "alt": "",
+          "file": "friends2023-logo-600w.png"
+        },
+        {
+          "alt": "",
+          "file": "GWP-Botanicals_1.png"
+        },
+        {
+          "alt": "",
+          "file": "store.svg"
+        },
+        {
+          "alt": "Turtle Protection Vehicle",
+          "file": "216146249_10_.jpg"
+        },
+        {
+          "alt": "Death Star™",
+          "file": "75419_P1.jpg"
+        },
+        {
+          "alt": "Millennium Falcon™",
+          "file": "75192_P1.jpg"
+        },
+        {
+          "alt": "Eiffel Tower",
+          "file": "217042290_1_.jpg"
+        },
+        {
+          "alt": "Venator-Class Republic Attack Cruiser",
+          "file": "75367_P1.jpg"
+        },
+        {
+          "alt": "Hogwarts™ Castle",
+          "file": "213849857_1_.jpg"
+        },
+        {
+          "alt": "Jabba's Sail Barge™",
+          "file": "75397_P1.jpg"
+        },
+        {
+          "alt": "Gringotts™ Wizarding Bank – Collectors' Edition",
+          "file": "76417_P1.jpg"
+        },
+        {
+          "alt": "McLaren P1™",
+          "file": "42172_P1.jpg"
+        },
+        {
+          "alt": "Tropical Aquarium",
+          "file": "10366_P1.jpg"
+        },
+        {
+          "alt": "The Lord of the Rings: Rivendell™",
+          "file": "10316_P1.jpg"
+        }
+      ],
+      "products": [
+        "Death Star™",
+        "Millennium Falcon™",
+        "Eiffel Tower",
+        "Venator-Class Republic Attack Cruiser",
+        "Hogwarts™ Castle",
+        "Jabba's Sail Barge™",
+        "Gringotts™ Wizarding Bank – Collectors' Edition",
+        "McLaren P1™",
+        "Tropical Aquarium",
+        "The Lord of the Rings: Rivendell™"
+      ],
+      "price": "SAR 99",
+      "addToCart": true
+    },
+    {
+      "url": "https://elegoqa.me-retail.com/saudi-en/wishlist/",
+      "title": "Wishlist",
+      "kind": "page",
+      "heading": "Wishlist",
+      "links": [
+        {
+          "text": "Deluxe Brick Box",
+          "href": "/saudi-en/deluxe-brick-box-10914"
+        },
+        {
+          "text": "Add to Cart",
+          "href": "(button)"
+        },
+        {
+          "text": "Remove item",
+          "href": "/saudi-en/wishlist/"
+        },
+        {
+          "text": "Fire Truck",
+          "href": "/saudi-en/fire-truck-10969"
+        },
+        {
+          "text": "Ferrari F2004 & Michael Schumacher",
+          "href": "/saudi-en/ferrari-f2004-and-michael-schumacher-11375"
+        },
+        {
+          "text": "Ford Model T",
+          "href": "/saudi-en/ford-model-t-11376"
+        },
+        {
+          "text": "PreOrder",
+          "href": "(button)"
+        },
+        {
+          "text": "McLaren MCL39 F1® Car",
+          "href": "/saudi-en/mclaren-mcl39-f1-car-42228"
+        },
+        {
+          "text": "Claude Monet – Bridge over a Pond of Water Lilies",
+          "href": "/saudi-en/claude-monet-bridge-over-a-pond-of-water-lilies-31220"
+        },
+        {
+          "text": "Flower Wall",
+          "href": "/saudi-en/flower-wall-11503"
+        },
+        {
+          "text": "Golden Retriever Puppy",
+          "href": "/saudi-en/golden-retriever-puppy-11384"
+        },
+        {
+          "text": "Star Trek: U.S.S. Enterprise NCC-1701-D™",
+          "href": "/saudi-en/star-trek-uss-enterprise-ncc-1701-d-10356"
+        },
+        {
+          "text": "McLaren F1® Team MCL38 Race Car",
+          "href": "/saudi-en/mclaren-f1-team-mcl38-race-car-77251"
+        },
+        {
+          "text": "2",
+          "href": "/saudi-en/wishlist/"
+        },
+        {
+          "text": "Next",
+          "href": "/saudi-en/wishlist/"
+        },
+        {
+          "text": "Delivery and Returns",
+          "href": "/saudi-en/"
+        },
+        {
+          "text": "FAQ's",
+          "href": "/saudi-en/"
+        },
+        {
+          "text": "Contact",
+          "href": "/saudi-en/contact/"
+        },
+        {
+          "text": "Replacement Parts and Instructions",
+          "href": "/saudi-en/"
+        },
+        {
+          "text": "Account Overview",
+          "href": "/saudi-en/customer/account/"
+        },
+        {
+          "text": "My Info",
+          "href": "/saudi-en/customer/account/edit/"
+        },
+        {
+          "text": "My Order",
+          "href": "/saudi-en/sales/order/history/"
+        },
+        {
+          "text": "My Address",
+          "href": "/saudi-en/customer/address/"
+        },
+        {
+          "text": "Logout",
+          "href": "/saudi-en/customer/account/logout/"
+        }
+      ],
+      "images": [
+        {
+          "alt": "Ferrari F2004 & Michael Schumacher",
+          "file": "11375_p1.jpg"
+        },
+        {
+          "alt": "Ford Model T",
+          "file": "11376_p1.jpg"
+        },
+        {
+          "alt": "McLaren MCL39 F1® Car",
+          "file": "42228_p1.jpg"
+        },
+        {
+          "alt": "Flower Wall",
+          "file": "11503_P1.jpg"
+        },
+        {
+          "alt": "Star Trek: U.S.S. Enterprise NCC-1701-D™",
+          "file": "10356_P1.jpg"
+        },
+        {
+          "alt": "McLaren F1® Team MCL38 Race Car",
+          "file": "77251_P1.jpg"
+        },
+        {
+          "alt": "support",
+          "file": "support.png"
+        }
+      ],
+      "products": [
+        "Deluxe Brick Box",
+        "Fire Truck",
+        "Ferrari F2004 & Michael Schumacher",
+        "Ford Model T",
+        "McLaren MCL39 F1® Car",
+        "Claude Monet – Bridge over a Pond of Water Lilies",
+        "Flower Wall",
+        "Golden Retriever Puppy",
+        "Star Trek: U.S.S. Enterprise NCC-1701-D™",
+        "McLaren F1® Team MCL38 Race Car"
+      ]
+    },
+    {
+      "url": "https://elegoqa.me-retail.com/saudi-en/customer/account/logoutSuccess/",
+      "title": "",
+      "kind": "page",
+      "heading": "You are signed out",
+      "links": [],
+      "images": []
+    },
+    {
+      "url": "https://elegoqa.me-retail.com/saudi-en/customer/account/login/referer/aHR0cHM6Ly9lbGVnb3FhLm1lLXJldGFpbC5jb20vc2F1ZGktZW4v/",
+      "title": "Account",
+      "kind": "page",
+      "heading": "Account",
+      "links": [
+        {
+          "text": "Register",
+          "href": "/saudi-en/customer/account/create/"
+        },
+        {
+          "text": "Sign In",
+          "href": "(button)"
+        },
+        {
+          "text": "Forgot Your Password?",
+          "href": "/saudi-en/customer/account/forgotpassword/"
+        }
+      ],
+      "images": []
+    },
+    {
+      "url": "https://elegoqa.me-retail.com/saudi-en/customer/account/",
+      "title": "My Account",
+      "kind": "page",
+      "heading": "",
+      "links": [
+        {
+          "text": "My Info",
+          "href": "/saudi-en/customer/account/edit/"
+        },
+        {
+          "text": "My Order",
+          "href": "/saudi-en/sales/order/history/"
+        },
+        {
+          "text": "My Address",
+          "href": "/saudi-en/customer/address/"
+        },
+        {
+          "text": "My Wishlist",
+          "href": "/saudi-en/wishlist/"
+        },
+        {
+          "text": "Logout",
+          "href": "/saudi-en/customer/account/logout/"
+        },
+        {
+          "text": "Delivery and Returns",
+          "href": "/saudi-en/"
+        },
+        {
+          "text": "FAQ's",
+          "href": "/saudi-en/"
+        },
+        {
+          "text": "Contact",
+          "href": "/saudi-en/contact/"
+        },
+        {
+          "text": "Replacement Parts and Instructions",
+          "href": "/saudi-en/"
+        }
+      ],
+      "images": [
+        {
+          "alt": "",
+          "file": "info.svg"
+        },
+        {
+          "alt": "",
+          "file": "order.svg"
+        },
+        {
+          "alt": "",
+          "file": "address.svg"
+        },
+        {
+          "alt": "",
+          "file": "wishlist.svg"
+        },
+        {
+          "alt": "support",
+          "file": "support.png"
+        }
+      ]
+    },
+    {
+      "url": "https://elegoqa.me-retail.com/saudi-en/lego-2-for-25off",
+      "title": "2 for 25% off | Official LEGO® Shop KSA",
+      "kind": "category",
+      "heading": "2 FOR 25% OFF",
+      "links": [
+        {
+          "text": "Home",
+          "href": "/saudi-en/"
+        },
+        {
+          "text": "Tractor and Market",
+          "href": "/saudi-en/tractor-and-market-10468"
+        },
+        {
+          "text": "Add to Cart",
+          "href": "(button)"
+        },
+        {
+          "text": "Add to Wish List",
+          "href": "void(0)"
+        },
+        {
+          "text": "Family House",
+          "href": "/saudi-en/family-house-10467"
+        },
+        {
+          "text": "Mickey Mouse Clubhouse with Minnie & Pluto",
+          "href": "/saudi-en/mickey-mouse-clubhouse-with-minnie-and-pluto-10465"
+        },
+        {
+          "text": "Dinosaur Spidey-Rex vs. Green Goblin",
+          "href": "/saudi-en/dinosaur-spidey-rex-vs-green-goblin-10463"
+        },
+        {
+          "text": "3 in 1 Creative Cute Pets",
+          "href": "/saudi-en/3-in-1-creative-cute-pets-10477"
+        },
+        {
+          "text": "3 in 1 Construction Site and Vehicles",
+          "href": "/saudi-en/3-in-1-construction-site-and-vehicles-10476"
+        },
+        {
+          "text": "3 in 1 Construction Vehicles",
+          "href": "/saudi-en/3-in-1-construction-vehicles-10475"
+        },
+        {
+          "text": "Creative Vehicles",
+          "href": "/saudi-en/creative-vehicles-10474"
+        },
+        {
+          "text": "Fire Truck with Hose and Firefighter",
+          "href": "/saudi-en/fire-truck-with-hose-and-firefighter-10473"
+        },
+        {
+          "text": "Blue Police Motorcycle",
+          "href": "/saudi-en/blue-police-motorcycle-10471"
+        },
+        {
+          "text": "3 in 1 Modern Family House with Figures",
+          "href": "/saudi-en/3-in-1-modern-family-house-with-figures-10470"
+        },
+        {
+          "text": "First Time at the Airport",
+          "href": "/saudi-en/first-time-at-the-airport-10443"
+        },
+        {
+          "text": "Grandpa Pig's Garden and Greenhouse",
+          "href": "/saudi-en/grandpa-pigs-garden-and-greenhouse-10461"
+        },
+        {
+          "text": "Bluey's Family House with Memory Game",
+          "href": "/saudi-en/blueys-family-house-with-memory-game-10459"
+        },
+        {
+          "text": "Ice Cream Trip with Bluey",
+          "href": "/saudi-en/ice-cream-trip-with-bluey-10458"
+        },
+        {
+          "text": "3in1 Dinosaurs on Wheels",
+          "href": "/saudi-en/3in1-dinosaurs-on-wheels-10451"
+        },
+        {
+          "text": "Hopsy's Castle Game",
+          "href": "/saudi-en/hopsys-castle-game-10450"
+        },
+        {
+          "text": "3in1 Animals on Wheels",
+          "href": "/saudi-en/3in1-animals-on-wheels-10448"
+        },
+        {
+          "text": "Shape Sorter: Puppy House",
+          "href": "/saudi-en/shape-sorter-puppy-house-10441"
+        },
+        {
+          "text": "McQueen's Visit to Doc's Garage",
+          "href": "/saudi-en/mcqueens-visit-to-docs-garage-10456"
+        },
+        {
+          "text": "Anna and Elsa's Frozen Castle Party",
+          "href": "/saudi-en/anna-and-elsas-frozen-castle-party-10455"
+        },
+        {
+          "text": "Winnie the Pooh's Birthday Party",
+          "href": "/saudi-en/winnie-the-poohs-birthday-party-10457"
+        },
+        {
+          "text": "Mickey Mouse Clubhouse & Car",
+          "href": "/saudi-en/mickey-mouse-clubhouse-and-car-10454"
+        },
+        {
+          "text": "Funfair",
+          "href": "/saudi-en/funfair-10453"
+        },
+        {
+          "text": "2",
+          "href": "/saudi-en/lego-2-for-25off"
+        },
+        {
+          "text": "3",
+          "href": "/saudi-en/lego-2-for-25off"
+        },
+        {
+          "text": "Next",
+          "href": "/saudi-en/lego-2-for-25off"
+        },
+        {
+          "text": "In Stock Online 48",
+          "href": "/saudi-en/lego-2-for-25off"
+        },
+        {
+          "text": "1½+ 13",
+          "href": "/saudi-en/lego-2-for-25off"
+        },
+        {
+          "text": "2+ 40",
+          "href": "/saudi-en/lego-2-for-25off"
+        },
+        {
+          "text": "3+ 8",
+          "href": "/saudi-en/lego-2-for-25off"
+        },
+        {
+          "text": "LEGO® DUPLO® PEPPA PIG 2",
+          "href": "/saudi-en/lego-2-for-25off"
+        },
+        {
+          "text": "Disney™ 2",
+          "href": "/saudi-en/lego-2-for-25off"
+        },
+        {
+          "text": "DUPLO® 57",
+          "href": "/saudi-en/lego-2-for-25off"
+        }
+      ],
+      "images": [
+        {
+          "alt": "Tractor and Market",
+          "file": "10468_p1.jpg"
+        },
+        {
+          "alt": "Family House",
+          "file": "10467_p1.jpg"
+        },
+        {
+          "alt": "Mickey Mouse Clubhouse with Minnie & Pluto",
+          "file": "10465_p1.jpg"
+        },
+        {
+          "alt": "Dinosaur Spidey-Rex vs. Green Goblin",
+          "file": "10463_p1.jpg"
+        },
+        {
+          "alt": "3 in 1 Creative Cute Pets",
+          "file": "10477_P1.jpg"
+        },
+        {
+          "alt": "3 in 1 Construction Site and Vehicles",
+          "file": "10476_p1.jpg"
+        },
+        {
+          "alt": "3 in 1 Construction Vehicles",
+          "file": "10475_P1.jpg"
+        },
+        {
+          "alt": "Creative Vehicles",
+          "file": "10474_p1.jpg"
+        },
+        {
+          "alt": "Fire Truck with Hose and Firefighter",
+          "file": "10473_p1.jpg"
+        },
+        {
+          "alt": "Blue Police Motorcycle",
+          "file": "10471_p1.jpg"
+        },
+        {
+          "alt": "3 in 1 Modern Family House with Figures",
+          "file": "10470_p1.jpg"
+        },
+        {
+          "alt": "First Time at the Airport",
+          "file": "10443_P1.jpg"
+        }
+      ],
+      "productCount": 61,
+      "products": [
+        "Tractor and Market",
+        "Family House",
+        "Mickey Mouse Clubhouse with Minnie & Pluto",
+        "Dinosaur Spidey-Rex vs. Green Goblin",
+        "3 in 1 Creative Cute Pets",
+        "3 in 1 Construction Site and Vehicles",
+        "3 in 1 Construction Vehicles",
+        "Creative Vehicles",
+        "Fire Truck with Hose and Firefighter",
+        "Blue Police Motorcycle",
+        "3 in 1 Modern Family House with Figures",
+        "First Time at the Airport",
+        "Grandpa Pig's Garden and Greenhouse",
+        "Bluey's Family House with Memory Game",
+        "Ice Cream Trip with Bluey",
+        "3in1 Dinosaurs on Wheels",
+        "Hopsy's Castle Game",
+        "3in1 Animals on Wheels",
+        "Shape Sorter: Puppy House",
+        "McQueen's Visit to Doc's Garage"
+      ]
+    },
+    {
+      "url": "https://elegoqa.me-retail.com/saudi-en/shop-by/interest/vehicles",
+      "title": "Vehicle Toys & Sets | Official LEGO® Shop KSA",
+      "kind": "category",
+      "heading": "VEHICLES",
+      "links": [
+        {
+          "text": "Home",
+          "href": "/saudi-en/"
+        },
+        {
+          "text": "Shop by",
+          "href": "/saudi-en/shop-by"
+        },
+        {
+          "text": "Interests",
+          "href": "/saudi-en/shop-by/interest"
+        },
+        {
+          "text": "Mario Kart™ – Luigi & Mach 8",
+          "href": "/saudi-en/mario-kart-luigi-and-mach-8-72050"
+        },
+        {
+          "text": "Add to Cart",
+          "href": "(button)"
+        },
+        {
+          "text": "Add to Wish List",
+          "href": "void(0)"
+        },
+        {
+          "text": "McLaren MCL39 F1® Car",
+          "href": "/saudi-en/mclaren-mcl39-f1-car-42228"
+        },
+        {
+          "text": "PreOrder",
+          "href": "(button)"
+        },
+        {
+          "text": "Brick Friday",
+          "href": "/saudi-en/ford-model-t-11376"
+        },
+        {
+          "text": "Ford Model T",
+          "href": "/saudi-en/ford-model-t-11376"
+        },
+        {
+          "text": "Jeep® Wrangler Rubicon SUV",
+          "href": "/saudi-en/jeep-wrangler-rubicon-suv-42227"
+        },
+        {
+          "text": "Yellow Motorcycle",
+          "href": "/saudi-en/yellow-motorcycle-42225"
+        },
+        {
+          "text": "Ferrari F2004 & Michael Schumacher",
+          "href": "/saudi-en/ferrari-f2004-and-michael-schumacher-11375"
+        },
+        {
+          "text": "McLaren W1",
+          "href": "/saudi-en/mclaren-w1-77257"
+        },
+        {
+          "text": "Time Machine from Back to the Future",
+          "href": "/saudi-en/time-machine-from-back-to-the-future-77256"
+        },
+        {
+          "text": "Lightning McQueen",
+          "href": "/saudi-en/lightning-mcqueen-77255"
+        },
+        {
+          "text": "Ferrari SF90 XX Stradale Sports Car",
+          "href": "/saudi-en/ferrari-sf90-xx-stradale-sports-car-77254"
+        },
+        {
+          "text": "Rides – Gaming Race Car",
+          "href": "/saudi-en/rides-gaming-race-car-60484"
+        },
+        {
+          "text": "Rides – Construction Loader",
+          "href": "/saudi-en/rides-construction-loader-60483"
+        },
+        {
+          "text": "Rides – Fire Truck",
+          "href": "/saudi-en/rides-fire-truck-60482"
+        },
+        {
+          "text": "Rides – Police Truck",
+          "href": "/saudi-en/rides-police-truck-60481"
+        },
+        {
+          "text": "Police Prisoner Transport Van",
+          "href": "/saudi-en/police-prisoner-transport-van-60479"
+        },
+        {
+          "text": "Cement Mixer",
+          "href": "/saudi-en/cement-mixer-60478"
+        },
+        {
+          "text": "Ninja Vehicle Tree House Battle",
+          "href": "/saudi-en/ninja-vehicle-tree-house-battle-71857"
+        },
+        {
+          "text": "Bugatti Vision GT Hyper Sports Car",
+          "href": "/saudi-en/bugatti-vision-gt-hyper-sports-car-77253"
+        },
+        {
+          "text": "APXGP Team Race Car from F1® The Movie",
+          "href": "/saudi-en/apxgp-team-race-car-from-f1-the-movie-77252"
+        },
+        {
+          "text": "Silver's Car vs. Knuckles' Monster Truck",
+          "href": "/saudi-en/silvers-car-vs-knuckles-monster-truck-77118"
+        },
+        {
+          "text": "Sonic: Speedster Lightning",
+          "href": "/saudi-en/sonic-speedster-lightning-77117"
+        },
+        {
+          "text": "Enchanted Flying Ford Anglia™",
+          "href": "/saudi-en/enchanted-flying-ford-anglia-76470"
+        },
+        {
+          "text": "Horse & Baby Foal Trailer",
+          "href": "/saudi-en/horse-and-baby-foal-trailer-42695"
+        },
+        {
+          "text": "Airplane, Service Truck & Hovercraft Remix",
+          "href": "/saudi-en/airplane-service-truck-and-hovercraft-remix-60505"
+        },
+        {
+          "text": "2",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "3",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "4",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "5",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "16",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "Next",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "Adults Welcome 3",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "Real Life Heroes 1",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "Race 3",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "2 For 189 3",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "Brick Friday 1",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "Bundle Offer 1",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "LIMITED EDITION COLLECTOR'S ITEM 1",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "In Stock Online 184",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "1½+ 2",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "2+ 18",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "3+ 3",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "4+ 29",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "5+ 28",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "6+ 50",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "7+ 67",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "8+ 41",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "9+ 51",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "10+ 26",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "11+ 7",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "12+ 3",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "14+ 2",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "18+ 43",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "2-5 2",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        }
+      ],
+      "images": [
+        {
+          "alt": "Mario Kart™ – Luigi & Mach 8",
+          "file": "72050_p1.jpg"
+        },
+        {
+          "alt": "McLaren MCL39 F1® Car",
+          "file": "42228_p1.jpg"
+        },
+        {
+          "alt": "Ford Model T",
+          "file": "11376_p1.jpg"
+        },
+        {
+          "alt": "Jeep® Wrangler Rubicon SUV",
+          "file": "42227_p1.jpg"
+        },
+        {
+          "alt": "Yellow Motorcycle",
+          "file": "42225_p1.jpg"
+        },
+        {
+          "alt": "Ferrari F2004 & Michael Schumacher",
+          "file": "11375_p1.jpg"
+        },
+        {
+          "alt": "McLaren W1",
+          "file": "77257_P1.jpg"
+        },
+        {
+          "alt": "Time Machine from Back to the Future",
+          "file": "77256_P1.jpg"
+        },
+        {
+          "alt": "Lightning McQueen",
+          "file": "77255_P1.jpg"
+        },
+        {
+          "alt": "Ferrari SF90 XX Stradale Sports Car",
+          "file": "77254_P1.jpg"
+        },
+        {
+          "alt": "Rides – Gaming Race Car",
+          "file": "60484_P1.jpg"
+        },
+        {
+          "alt": "Rides – Construction Loader",
+          "file": "60483_P1.jpg"
+        }
+      ],
+      "productCount": 373,
+      "products": [
+        "Mario Kart™ – Luigi & Mach 8",
+        "McLaren MCL39 F1® Car",
+        "Ford Model T",
+        "Jeep® Wrangler Rubicon SUV",
+        "Yellow Motorcycle",
+        "Ferrari F2004 & Michael Schumacher",
+        "McLaren W1",
+        "Time Machine from Back to the Future",
+        "Lightning McQueen",
+        "Ferrari SF90 XX Stradale Sports Car",
+        "Rides – Gaming Race Car",
+        "Rides – Construction Loader",
+        "Rides – Fire Truck",
+        "Rides – Police Truck",
+        "Police Prisoner Transport Van",
+        "Cement Mixer",
+        "Ninja Vehicle Tree House Battle",
+        "Bugatti Vision GT Hyper Sports Car",
+        "APXGP Team Race Car from F1® The Movie",
+        "Silver's Car vs. Knuckles' Monster Truck"
+      ]
+    },
+    {
+      "url": "https://elegoqa.me-retail.com/saudi-en/buy-2-get-1-free",
+      "title": "Buy 2 Get 1 Free | Official LEGO® Shop KSA",
+      "kind": "category",
+      "heading": "BUY 2 GET 1",
+      "links": [
+        {
+          "text": "Home",
+          "href": "/saudi-en/"
+        },
+        {
+          "text": "Poinsettia",
+          "href": "/saudi-en/poinsettia-10370"
+        },
+        {
+          "text": "Add to Cart",
+          "href": "(button)"
+        },
+        {
+          "text": "Add to Wish List",
+          "href": "void(0)"
+        },
+        {
+          "text": "Clone Trooper™ & Battle Droid™ Battle Pack",
+          "href": "/saudi-en/clone-trooper-and-battle-droid-battle-pack-75372"
+        },
+        {
+          "text": "The Hulk Truck vs. Thanos",
+          "href": "/saudi-en/the-hulk-truck-vs-thanos-76312"
+        },
+        {
+          "text": "Millennium Falcon™",
+          "href": "/saudi-en/millennium-falcon-75192"
+        },
+        {
+          "text": "Flower Bouquet",
+          "href": "/saudi-en/flower-bouquet-10280"
+        },
+        {
+          "text": "Reznor Knockdown Expansion Set",
+          "href": "/saudi-en/reznor-knockdown-expansion-set-71390"
+        },
+        {
+          "text": "BMW M 1000 RR",
+          "href": "/saudi-en/bmw-m-1000-rr-42130"
+        },
+        {
+          "text": "Optimus Prime",
+          "href": "/saudi-en/optimus-prime-10302"
+        },
+        {
+          "text": "Express Passenger Train",
+          "href": "/saudi-en/express-passenger-train-60337"
+        },
+        {
+          "text": "Great Pyramid of Giza",
+          "href": "/saudi-en/great-pyramid-of-giza-21058"
+        },
+        {
+          "text": "The Mandalorian™ Helmet",
+          "href": "/saudi-en/the-mandalorian-helmet-75328"
+        },
+        {
+          "text": "Fire Truck",
+          "href": "/saudi-en/fire-truck-10969"
+        },
+        {
+          "text": "TIE Bomber™",
+          "href": "/saudi-en/tie-bomber-75347"
+        },
+        {
+          "text": "Hokusai – The Great Wave",
+          "href": "/saudi-en/hokusai-the-great-wave-31208"
+        },
+        {
+          "text": "Captain Rex™ Helmet",
+          "href": "/saudi-en/captain-rex-helmet-75349"
+        },
+        {
+          "text": "NASA Mars Rover Perseverance",
+          "href": "/saudi-en/nasa-mars-rover-perseverance-42158"
+        },
+        {
+          "text": "Tenoo Jedi Temple™",
+          "href": "/saudi-en/tenoo-jedi-temple-75358"
+        },
+        {
+          "text": "Audi RS Q e-tron",
+          "href": "/saudi-en/audi-rs-q-e-tron-42160"
+        },
+        {
+          "text": "Tranquil Garden",
+          "href": "/saudi-en/tranquil-garden-10315"
+        },
+        {
+          "text": "Gringotts™ Wizarding Bank – Collectors' Edition",
+          "href": "/saudi-en/gringotts-wizarding-bank-collectors-edition-76417"
+        },
+        {
+          "text": "Venator-Class Republic Attack Cruiser",
+          "href": "/saudi-en/venator-class-republic-attack-cruiser-75367"
+        },
+        {
+          "text": "The Hoopty",
+          "href": "/saudi-en/the-hoopty-76232"
+        },
+        {
+          "text": "Lamborghini Huracán Tecnica",
+          "href": "/saudi-en/lamborghini-huracan-tecnica-42161"
+        },
+        {
+          "text": "Mars Space Base and Rocket",
+          "href": "/saudi-en/mars-space-base-and-rocket-42605"
+        },
+        {
+          "text": "2",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "3",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "4",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "5",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "25",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "Next",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "Accessories 2",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "Adults Welcome 3",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "Fantasy 1",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "Home Décor 1",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "2 For 189 4",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "In Stock Online 239",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "1½+ 5",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "2+ 17",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "3+ 8",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "4+ 28",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "5+ 25",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "6+ 64",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "7+ 78",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "8+ 105",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "13+ 1",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "9+ 79",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "10+ 44",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "11+ 3",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "12+ 13",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "14+ 5",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "16+ 3",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "18+ 98",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "5-12 2",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "LEGO® DUPLO® PEPPA PIG 1",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "LEGO® ONE PIECE 1",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "Architecture 3",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "Batman™ 4",
+          "href": "/saudi-en/buy-2-get-1-free"
+        }
+      ],
+      "images": [
+        {
+          "alt": "Poinsettia",
+          "file": "10370_P1.jpg"
+        },
+        {
+          "alt": "Clone Trooper™ & Battle Droid™ Battle Pack",
+          "file": "75372_F1.jpg"
+        },
+        {
+          "alt": "The Hulk Truck vs. Thanos",
+          "file": "76312_P1.jpg"
+        },
+        {
+          "alt": "Millennium Falcon™",
+          "file": "75192_P1.jpg"
+        },
+        {
+          "alt": "Flower Bouquet",
+          "file": "10280_P1.jpg"
+        },
+        {
+          "alt": "Reznor Knockdown Expansion Set",
+          "file": "215460289_1_.jpg"
+        },
+        {
+          "alt": "BMW M 1000 RR",
+          "file": "216146285_1_.jpg"
+        },
+        {
+          "alt": "Optimus Prime",
+          "file": "216631568_1_.jpg"
+        },
+        {
+          "alt": "Express Passenger Train",
+          "file": "216631566_1_.jpg"
+        },
+        {
+          "alt": "Great Pyramid of Giza",
+          "file": "21058_P1.jpg"
+        },
+        {
+          "alt": "The Mandalorian™ Helmet",
+          "file": "216751231_1_.jpg"
+        },
+        {
+          "alt": "Fire Truck",
+          "file": "216971570_1_.jpg"
+        }
+      ],
+      "productCount": 578,
+      "products": [
+        "Poinsettia",
+        "Clone Trooper™ & Battle Droid™ Battle Pack",
+        "The Hulk Truck vs. Thanos",
+        "Millennium Falcon™",
+        "Flower Bouquet",
+        "Reznor Knockdown Expansion Set",
+        "BMW M 1000 RR",
+        "Optimus Prime",
+        "Express Passenger Train",
+        "Great Pyramid of Giza",
+        "The Mandalorian™ Helmet",
+        "Fire Truck",
+        "TIE Bomber™",
+        "Hokusai – The Great Wave",
+        "Captain Rex™ Helmet",
+        "NASA Mars Rover Perseverance",
+        "Tenoo Jedi Temple™",
+        "Audi RS Q e-tron",
+        "Tranquil Garden",
+        "Gringotts™ Wizarding Bank – Collectors' Edition"
+      ]
+    },
+    {
+      "url": "https://elegoqa.me-retail.com/saudi-en/new",
+      "title": "New LEGO® Sets | Official LEGO® Online Store KSA",
+      "kind": "category",
+      "heading": "NEW",
+      "links": [
+        {
+          "text": "Home",
+          "href": "/saudi-en/"
+        },
+        {
+          "text": "LEGO® Scuderia Ferrari HP Lewis Hamilton Helmet",
+          "href": "/saudi-en/scuderia-ferrari-hp-lewis-hamilton-helmet-43022"
+        },
+        {
+          "text": "PreOrder",
+          "href": "(button)"
+        },
+        {
+          "text": "Add to Wish List",
+          "href": "void(0)"
+        },
+        {
+          "text": "New Republic X-Wing Starfighter™",
+          "href": "/saudi-en/new-republic-x-wing-starfighter-75460"
+        },
+        {
+          "text": "The Razor Crest™",
+          "href": "/saudi-en/the-razor-crest-75447"
+        },
+        {
+          "text": "Grogu™ (Mandalorian Apprentice)",
+          "href": "/saudi-en/grogu-mandalorian-apprentice-75446"
+        },
+        {
+          "text": "Nike Air Max 95 x LEGO® Set",
+          "href": "/saudi-en/nike-air-max-95-x-lego-set-43025"
+        },
+        {
+          "text": "McLaren MCL39 F1® Car",
+          "href": "/saudi-en/mclaren-mcl39-f1-car-42228"
+        },
+        {
+          "text": "Claude Monet – Bridge over a Pond of Water Lilies",
+          "href": "/saudi-en/claude-monet-bridge-over-a-pond-of-water-lilies-31220"
+        },
+        {
+          "text": "Brick Friday",
+          "href": "/saudi-en/ford-model-t-11376"
+        },
+        {
+          "text": "Ford Model T",
+          "href": "/saudi-en/ford-model-t-11376"
+        },
+        {
+          "text": "Winnie the Pooh",
+          "href": "/saudi-en/winnie-the-pooh-43300"
+        },
+        {
+          "text": "Anzellan Starship",
+          "href": "/saudi-en/anzellan-starship-75445"
+        },
+        {
+          "text": "Add to Cart",
+          "href": "(button)"
+        },
+        {
+          "text": "Police Train Heist",
+          "href": "/saudi-en/police-train-heist-60508"
+        },
+        {
+          "text": "F1® Display Truck with Audi F1® Race Car",
+          "href": "/saudi-en/f1-display-truck-with-audi-f1-race-car-60493"
+        },
+        {
+          "text": "Kevin & Dug",
+          "href": "/saudi-en/kevin-and-dug-43290"
+        },
+        {
+          "text": "Sally's Flowerpot",
+          "href": "/saudi-en/sallys-flowerpot-43288"
+        },
+        {
+          "text": "Jeep® Wrangler Rubicon SUV",
+          "href": "/saudi-en/jeep-wrangler-rubicon-suv-42227"
+        },
+        {
+          "text": "Yellow Motorcycle",
+          "href": "/saudi-en/yellow-motorcycle-42225"
+        },
+        {
+          "text": "London Bus",
+          "href": "/saudi-en/london-bus-40953"
+        },
+        {
+          "text": "Magnolia Branches",
+          "href": "/saudi-en/magnolia-branches-11510"
+        },
+        {
+          "text": "Ferrari F2004 & Michael Schumacher",
+          "href": "/saudi-en/ferrari-f2004-and-michael-schumacher-11375"
+        },
+        {
+          "text": "The Lord of the Rings: Sauron's Helmet",
+          "href": "/saudi-en/the-lord-of-the-rings-saurons-helmet-11373"
+        },
+        {
+          "text": "Tractor and Market",
+          "href": "/saudi-en/tractor-and-market-10468"
+        },
+        {
+          "text": "Family House",
+          "href": "/saudi-en/family-house-10467"
+        },
+        {
+          "text": "Mickey Mouse Clubhouse with Minnie & Pluto",
+          "href": "/saudi-en/mickey-mouse-clubhouse-with-minnie-and-pluto-10465"
+        },
+        {
+          "text": "Dinosaur Spidey-Rex vs. Green Goblin",
+          "href": "/saudi-en/dinosaur-spidey-rex-vs-green-goblin-10463"
+        },
+        {
+          "text": "2",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "3",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "4",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "5",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "9",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "Next",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "Everyday Essential 1",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "Brick Friday 1",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "In Stock Online 153",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "1½+ 2",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "2+ 9",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "3+ 1",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "4+ 8",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "5+ 16",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "6+ 22",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "7+ 35",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "8+ 15",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "9+ 27",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "10+ 27",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "11+ 2",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "12+ 5",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "14+ 8",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "18+ 28",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "LEGO® EDITIONS 4",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "LEGO® POKéMON™ 2",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "Architecture 1",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "Batman™ 4",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "Botanical Collection 7",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "BrickHeadz 10",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "City 21",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "Creator 3in1 8",
+          "href": "/saudi-en/new"
+        }
+      ],
+      "images": [
+        {
+          "alt": "LEGO® Scuderia Ferrari HP Lewis Hamilton Helmet",
+          "file": "43022_p1_1.jpg"
+        },
+        {
+          "alt": "New Republic X-Wing Starfighter™",
+          "file": "75460_p1.jpg"
+        },
+        {
+          "alt": "The Razor Crest™",
+          "file": "75447_p1.jpg"
+        },
+        {
+          "alt": "Grogu™ (Mandalorian Apprentice)",
+          "file": "75446_p1.jpg"
+        },
+        {
+          "alt": "Nike Air Max 95 x LEGO® Set",
+          "file": "43025_p1.jpg"
+        },
+        {
+          "alt": "McLaren MCL39 F1® Car",
+          "file": "42228_p1.jpg"
+        },
+        {
+          "alt": "Claude Monet – Bridge over a Pond of Water Lilies",
+          "file": "31220_p1.jpg"
+        },
+        {
+          "alt": "Ford Model T",
+          "file": "11376_p1.jpg"
+        },
+        {
+          "alt": "Winnie the Pooh",
+          "file": "43300_p1.jpg"
+        },
+        {
+          "alt": "Anzellan Starship",
+          "file": "75445_p1.jpg"
+        },
+        {
+          "alt": "Police Train Heist",
+          "file": "60508_p1.jpg"
+        },
+        {
+          "alt": "F1® Display Truck with Audi F1® Race Car",
+          "file": "60493_p1.jpg"
+        },
+        {
+          "alt": "Family House",
+          "file": "10467_p1.jpg"
+        }
+      ],
+      "productCount": 205,
+      "products": [
+        "LEGO® Scuderia Ferrari HP Lewis Hamilton Helmet",
+        "New Republic X-Wing Starfighter™",
+        "The Razor Crest™",
+        "Grogu™ (Mandalorian Apprentice)",
+        "Nike Air Max 95 x LEGO® Set",
+        "McLaren MCL39 F1® Car",
+        "Claude Monet – Bridge over a Pond of Water Lilies",
+        "Ford Model T",
+        "Winnie the Pooh",
+        "Anzellan Starship",
+        "Police Train Heist",
+        "F1® Display Truck with Audi F1® Race Car",
+        "Kevin & Dug",
+        "Sally's Flowerpot",
+        "Jeep® Wrangler Rubicon SUV",
+        "Yellow Motorcycle",
+        "London Bus",
+        "Magnolia Branches",
+        "Ferrari F2004 & Michael Schumacher",
+        "The Lord of the Rings: Sauron's Helmet"
+      ]
+    },
+    {
+      "url": "https://elegoqa.me-retail.com/saudi-en/shop-by/interest/f1",
+      "title": "Formula 1 Sets | Official LEGO® Shop KSA",
+      "kind": "category",
+      "heading": "Formula 1®",
+      "links": [
+        {
+          "text": "Home",
+          "href": "/saudi-en/"
+        },
+        {
+          "text": "Shop by",
+          "href": "/saudi-en/shop-by"
+        },
+        {
+          "text": "Interests",
+          "href": "/saudi-en/shop-by/interest"
+        },
+        {
+          "text": "Race",
+          "href": "/saudi-en/mclaren-f1-team-mcl38-race-car-77251"
+        },
+        {
+          "text": "McLaren F1® Team MCL38 Race Car",
+          "href": "/saudi-en/mclaren-f1-team-mcl38-race-car-77251"
+        },
+        {
+          "text": "Add to Cart",
+          "href": "(button)"
+        },
+        {
+          "text": "Add to Wish List",
+          "href": "void(0)"
+        },
+        {
+          "text": "MoneyGram Haas F1® Team VF-24 Race Car",
+          "href": "/saudi-en/moneygram-haas-f1-team-vf-24-race-car-77250"
+        },
+        {
+          "text": "Williams Racing FW46 F1® Race Car",
+          "href": "/saudi-en/williams-racing-fw46-f1-race-car-77249"
+        },
+        {
+          "text": "BWT Alpine F1® Team A524 Race Car",
+          "href": "/saudi-en/bwt-alpine-f1-team-a524-race-car-77248"
+        },
+        {
+          "text": "Visa Cash App RB VCARB 01 F1® Race Car",
+          "href": "/saudi-en/visa-cash-app-rb-vcarb-01-f1-race-car-77246"
+        },
+        {
+          "text": "Aston Martin Aramco F1® AMR24 Race Car",
+          "href": "/saudi-en/aston-martin-aramco-f1-amr24-race-car-77245"
+        },
+        {
+          "text": "Mercedes-AMG F1® W15 Race Car",
+          "href": "/saudi-en/mercedes-amg-f1-w15-race-car-77244"
+        },
+        {
+          "text": "Race",
+          "href": "/saudi-en/oracle-red-bull-racing-rb20-f1-race-car-77243"
+        },
+        {
+          "text": "Oracle Red Bull Racing RB20 F1® Race Car",
+          "href": "/saudi-en/oracle-red-bull-racing-rb20-f1-race-car-77243"
+        },
+        {
+          "text": "Race",
+          "href": "/saudi-en/ferrari-sf-24-f1-race-car-77242"
+        },
+        {
+          "text": "Ferrari SF-24 F1® Race Car",
+          "href": "/saudi-en/ferrari-sf-24-f1-race-car-77242"
+        },
+        {
+          "text": "KICK Sauber F1® Team C44 Race Car",
+          "href": "/saudi-en/kick-sauber-f1-team-c44-race-car-77247"
+        },
+        {
+          "text": "F1® Team Race Cars & Drivers",
+          "href": "/saudi-en/f1-team-race-cars-and-drivers-10445"
+        },
+        {
+          "text": "F1® Williams Racing & Haas F1® Race Cars",
+          "href": "/saudi-en/f1-williams-racing-and-haas-f1-race-cars-60464"
+        },
+        {
+          "text": "F1® Truck with RB20 & AMR24 F1® Cars",
+          "href": "/saudi-en/f1-truck-with-rb20-and-amr24-f1-cars-60445"
+        },
+        {
+          "text": "F1® Pit Stop & Pit Crew with Ferrari Car",
+          "href": "/saudi-en/f1-pit-stop-and-pit-crew-with-ferrari-car-60443"
+        },
+        {
+          "text": "F1® Driver with McLaren Race Car",
+          "href": "/saudi-en/f1-driver-with-mclaren-race-car-60442"
+        },
+        {
+          "text": "Ferrari SF-24 F1",
+          "href": "/saudi-en/ferrari-sf-24-f1-42207"
+        },
+        {
+          "text": "Out of Stock Online",
+          "href": "(button)"
+        },
+        {
+          "text": "Oracle Red Bull Racing RB20 F1 Car",
+          "href": "/saudi-en/oracle-red-bull-racing-rb20-f1-car-42206"
+        },
+        {
+          "text": "LIMITED EDITION COLLECTOR'S ITEM",
+          "href": "/saudi-en/mclaren-mp44-and-ayrton-senna-10330"
+        },
+        {
+          "text": "McLaren MP4/4 & Ayrton Senna",
+          "href": "/saudi-en/mclaren-mp44-and-ayrton-senna-10330"
+        },
+        {
+          "text": "F1® Garage & Mercedes-AMG & Alpine Cars",
+          "href": "/saudi-en/f1-garage-and-mercedes-amg-and-alpine-cars-60444"
+        },
+        {
+          "text": "Notify me",
+          "href": ";"
+        },
+        {
+          "text": "Mercedes-AMG F1 W12 E Performance & Mercedes-AMG Project One",
+          "href": "/saudi-en/mercedes-amg-f1-w12-e-performance-and-mercedes-amg-project-one-76909"
+        },
+        {
+          "text": "McLaren Formula 1™ Race Car",
+          "href": "/saudi-en/mclaren-formula-1-race-car-42141"
+        },
+        {
+          "text": "Race Car",
+          "href": "/saudi-en/race-car-60322"
+        },
+        {
+          "text": "Race 3",
+          "href": "/saudi-en/shop-by/interest/f1"
+        },
+        {
+          "text": "LIMITED EDITION COLLECTOR'S ITEM 1",
+          "href": "/saudi-en/shop-by/interest/f1"
+        },
+        {
+          "text": "In Stock Online 15",
+          "href": "/saudi-en/shop-by/interest/f1"
+        },
+        {
+          "text": "2+ 1",
+          "href": "/saudi-en/shop-by/interest/f1"
+        },
+        {
+          "text": "4+ 2",
+          "href": "/saudi-en/shop-by/interest/f1"
+        },
+        {
+          "text": "6+ 2",
+          "href": "/saudi-en/shop-by/interest/f1"
+        },
+        {
+          "text": "7+ 1",
+          "href": "/saudi-en/shop-by/interest/f1"
+        },
+        {
+          "text": "8+ 1",
+          "href": "/saudi-en/shop-by/interest/f1"
+        },
+        {
+          "text": "9+ 1",
+          "href": "/saudi-en/shop-by/interest/f1"
+        },
+        {
+          "text": "10+ 11",
+          "href": "/saudi-en/shop-by/interest/f1"
+        },
+        {
+          "text": "18+ 3",
+          "href": "/saudi-en/shop-by/interest/f1"
+        },
+        {
+          "text": "City 6",
+          "href": "/saudi-en/shop-by/interest/f1"
+        },
+        {
+          "text": "DUPLO® 1",
+          "href": "/saudi-en/shop-by/interest/f1"
+        },
+        {
+          "text": "LEGO® Icons 1",
+          "href": "/saudi-en/shop-by/interest/f1"
+        },
+        {
+          "text": "Speed Champions 11",
+          "href": "/saudi-en/shop-by/interest/f1"
+        },
+        {
+          "text": "Technic 3",
+          "href": "/saudi-en/shop-by/interest/f1"
+        }
+      ],
+      "images": [
+        {
+          "alt": "Formula 1®",
+          "file": "PLPLogo-Formula1.png"
+        },
+        {
+          "alt": "McLaren F1® Team MCL38 Race Car",
+          "file": "77251_P1.jpg"
+        },
+        {
+          "alt": "MoneyGram Haas F1® Team VF-24 Race Car",
+          "file": "77250_P1.jpg"
+        },
+        {
+          "alt": "Williams Racing FW46 F1® Race Car",
+          "file": "77249_P1.jpg"
+        },
+        {
+          "alt": "BWT Alpine F1® Team A524 Race Car",
+          "file": "77248_P1.jpg"
+        },
+        {
+          "alt": "Visa Cash App RB VCARB 01 F1® Race Car",
+          "file": "77246_P1.jpg"
+        },
+        {
+          "alt": "Aston Martin Aramco F1® AMR24 Race Car",
+          "file": "77245_P1.jpg"
+        },
+        {
+          "alt": "Mercedes-AMG F1® W15 Race Car",
+          "file": "77244_P1.jpg"
+        },
+        {
+          "alt": "Oracle Red Bull Racing RB20 F1® Race Car",
+          "file": "77243_P1.jpg"
+        },
+        {
+          "alt": "Ferrari SF-24 F1® Race Car",
+          "file": "77242_P1.jpg"
+        }
+      ],
+      "productCount": 22,
+      "products": [
+        "McLaren F1® Team MCL38 Race Car",
+        "MoneyGram Haas F1® Team VF-24 Race Car",
+        "Williams Racing FW46 F1® Race Car",
+        "BWT Alpine F1® Team A524 Race Car",
+        "Visa Cash App RB VCARB 01 F1® Race Car",
+        "Aston Martin Aramco F1® AMR24 Race Car",
+        "Mercedes-AMG F1® W15 Race Car",
+        "Oracle Red Bull Racing RB20 F1® Race Car",
+        "Ferrari SF-24 F1® Race Car",
+        "KICK Sauber F1® Team C44 Race Car",
+        "F1® Team Race Cars & Drivers",
+        "F1® Williams Racing & Haas F1® Race Cars",
+        "F1® Truck with RB20 & AMR24 F1® Cars",
+        "F1® Pit Stop & Pit Crew with Ferrari Car",
+        "F1® Driver with McLaren Race Car",
+        "Ferrari SF-24 F1",
+        "Oracle Red Bull Racing RB20 F1 Car",
+        "McLaren MP4/4 & Ayrton Senna",
+        "F1® Garage & Mercedes-AMG & Alpine Cars",
+        "Mercedes-AMG F1 W12 E Performance & Mercedes-AMG Project One"
+      ]
+    },
+    {
+      "url": "https://elegoqa.me-retail.com/saudi-en/about-us",
+      "title": "About us | Official LEGO® Shop KSA",
+      "kind": "page",
+      "heading": "About Us",
+      "links": [
+        {
+          "text": "See our Blog page.",
+          "href": "/saudi-en/blog/"
+        },
+        {
+          "text": "See our landing page.",
+          "href": "/saudi-en/black-friday-lp/"
+        }
+      ],
+      "images": []
+    },
+    {
+      "url": "https://elegoqa.me-retail.com/saudi-en/faq",
+      "title": "Frequently Asked Questions | Official LEGO® Shop KSA",
+      "kind": "page",
+      "heading": "FAQ",
+      "links": [
+        {
+          "text": "Aramex Website",
+          "href": "/sa/en/track/shipments"
+        },
+        {
+          "text": "<email>",
+          "href": "<email>"
+        },
+        {
+          "text": "Store Locator",
+          "href": "/saudi-en/store-locator"
+        },
+        {
+          "text": "Replace missing parts",
+          "href": "/en-us/service/replacementparts/"
+        }
+      ],
+      "images": []
+    },
+    {
+      "url": "https://elegoqa.me-retail.com/saudi-en/store-locator/",
+      "title": "Stores Locator | LEGO® Certified Store KSA",
+      "kind": "page",
+      "heading": "LEGO KSA Stores",
+      "links": [
+        {
+          "text": "LEGO - JEDDAH - MALL OF ARABIA",
+          "href": "/maps"
+        },
+        {
+          "text": "Phone Number: <phone>",
+          "href": "<phone>"
+        },
+        {
+          "text": "LEGO - MAKKAH - MAKKAH MALL",
+          "href": "/maps"
+        },
+        {
+          "text": "Phone Number: <phone>",
+          "href": "<phone>"
+        },
+        {
+          "text": "LEGO - DHAHRAN - MALL OF DHAHRAN",
+          "href": "/maps"
+        },
+        {
+          "text": "Phone Number: <phone>",
+          "href": "<phone>"
+        },
+        {
+          "text": "LEGO - RIYADH - RIYADH PARK MALL",
+          "href": "/maps"
+        },
+        {
+          "text": "Phone Number: <phone>",
+          "href": "<phone>"
+        },
+        {
+          "text": "LEGO - JEDDAH - RED SEA MALL",
+          "href": "/maps"
+        },
+        {
+          "text": "Phone Number:",
+          "href": ""
+        },
+        {
+          "text": "LEGO - RIYADH - PANORAMA MALL",
+          "href": "/maps"
+        },
+        {
+          "text": "Phone Number: <phone>",
+          "href": "<phone>"
+        },
+        {
+          "text": "LEGO - JEDDAH - VILLAGE MALL",
+          "href": "/maps"
+        }
+      ],
+      "images": []
+    },
+    {
+      "url": "https://elegoqa.me-retail.com/saudi-en/delivery-information",
+      "title": "Delivery Information | Official LEGO® Shop KSA",
+      "kind": "page",
+      "heading": "Delivery Information",
+      "links": [],
+      "images": []
+    },
+    {
+      "url": "https://elegoqa.me-retail.com/saudi-en/terms-conditions",
+      "title": "Terms and Conditions | Official LEGO® Shop KSA",
+      "kind": "page",
+      "heading": "Terms & Conditions",
+      "links": [],
+      "images": []
+    },
+    {
+      "url": "https://elegoqa.me-retail.com/saudi-en/privacy-policy",
+      "title": "Privacy Policy | Official LEGO® Shop KSA",
+      "kind": "page",
+      "heading": "Privacy Policy",
+      "links": [
+        {
+          "text": "lego.saudiblocks.com",
+          "href": "/"
+        },
+        {
+          "text": "Terms & Conditions",
+          "href": "/saudi-en/terms-conditions"
+        },
+        {
+          "text": "Delivery & Returns Policy",
+          "href": "/saudi-en/delivery-information"
+        }
+      ],
+      "images": []
+    },
+    {
+      "url": "https://elegoqa.me-retail.com/saudi-en/contact",
+      "title": "Contact Us",
+      "kind": "page",
+      "heading": "Contact Us",
+      "links": [
+        {
+          "text": "Submit",
+          "href": "(button)"
+        },
+        {
+          "text": "<email>",
+          "href": "<email>"
+        }
+      ],
+      "images": []
+    },
+    {
+      "url": "https://elegoqa.me-retail.com/saudi-en/",
+      "title": "Home | Official LEGO® Shop KSA",
+      "kind": "home",
+      "heading": "LEGO® KSA CERTIFIED STORE",
+      "links": [
+        {
+          "text": "Shop now",
+          "href": "/saudi-en/lego-2-for-25off"
+        },
+        {
+          "text": "25% Offer",
+          "href": "/saudi-en/lego-2-for-25off"
+        },
+        {
+          "text": "New",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "Exclusive",
+          "href": "/saudi-en/exclusive"
+        },
+        {
+          "text": "Bestsellers",
+          "href": "/saudi-en/bestsellers"
+        },
+        {
+          "text": "Hard to find",
+          "href": "/saudi-en/shop-by/hard-to-find"
+        },
+        {
+          "text": "Vehicles",
+          "href": "/saudi-en/shop-by/interest/cars"
+        },
+        {
+          "text": "Offers",
+          "href": "/saudi-en/lego-offers-sale"
+        },
+        {
+          "text": "View All",
+          "href": "/saudi-en/shop-by/interest/vehicles"
+        },
+        {
+          "text": "Brick Friday",
+          "href": "/saudi-en/ford-model-t-11376"
+        },
+        {
+          "text": "Ford Model T",
+          "href": "/saudi-en/ford-model-t-11376"
+        },
+        {
+          "text": "PreOrder",
+          "href": "(button)"
+        },
+        {
+          "text": "ADD TO WISH LIST",
+          "href": "void(0)"
+        },
+        {
+          "text": "Ferrari F2004 & Michael Schumacher",
+          "href": "/saudi-en/ferrari-f2004-and-michael-schumacher-11375"
+        },
+        {
+          "text": "Add to Cart",
+          "href": "(button)"
+        },
+        {
+          "text": "McLaren P1™",
+          "href": "/saudi-en/mclaren-p1-42172"
+        },
+        {
+          "text": "Williams Racing FW14B & Nigel Mansell",
+          "href": "/saudi-en/williams-racing-fw14b-and-nigel-mansell-10353"
+        },
+        {
+          "text": "TIE Interceptor™",
+          "href": "/saudi-en/tie-interceptor-75382"
+        },
+        {
+          "text": "Ninja Combat Vehicle",
+          "href": "/saudi-en/ninja-combat-vehicle-71844"
+        },
+        {
+          "text": "Ninja Vehicle Tree House Battle",
+          "href": "/saudi-en/ninja-vehicle-tree-house-battle-71857"
+        },
+        {
+          "text": "Zane's Ultra Combiner Mech",
+          "href": "/saudi-en/zanes-ultra-combiner-mech-71834"
+        },
+        {
+          "text": "Central Train Station",
+          "href": "/saudi-en/central-train-station-60469"
+        },
+        {
+          "text": "Lamborghini Countach 5000 Quattrovalvole",
+          "href": "/saudi-en/lamborghini-countach-5000-quattrovalvole-10337"
+        },
+        {
+          "text": "3 in 1 Construction Site and Vehicles",
+          "href": "/saudi-en/3-in-1-construction-site-and-vehicles-10476"
+        },
+        {
+          "text": "Travel Boat Adventure",
+          "href": "/saudi-en/travel-boat-adventure-42664"
+        },
+        {
+          "text": "Lunar Outpost® Moon Rover Space Vehicle",
+          "href": "/saudi-en/lunar-outpost-moon-rover-space-vehicle-42211"
+        },
+        {
+          "text": "Interactive Adventure Train",
+          "href": "/saudi-en/interactive-adventure-train-10427"
+        },
+        {
+          "text": "Bundle Offer",
+          "href": "/saudi-en/porsche-gt4-e-performance-race-car-42176"
+        },
+        {
+          "text": "Porsche GT4 e-Performance Race Car",
+          "href": "/saudi-en/porsche-gt4-e-performance-race-car-42176"
+        },
+        {
+          "text": "Concorde",
+          "href": "/saudi-en/concorde-10318"
+        },
+        {
+          "text": "Shop now",
+          "href": "/saudi-en/shop-by/themes/lego-speed-champions"
+        },
+        {
+          "text": "Shop now",
+          "href": "/saudi-en/shop-by/themes/lego-technic"
+        },
+        {
+          "text": "Shop now",
+          "href": "/saudi-en/shop-by/themes/lego-city"
+        },
+        {
+          "text": "Shop now",
+          "href": "/saudi-en/shop-by/themes/lego-icons"
+        },
+        {
+          "text": "Shop now",
+          "href": "/saudi-en/buy-2-get-1-free"
+        },
+        {
+          "text": "View All",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "LEGO® Scuderia Ferrari HP Lewis Hamilton Helmet",
+          "href": "/saudi-en/scuderia-ferrari-hp-lewis-hamilton-helmet-43022"
+        },
+        {
+          "text": "Nike Air Max 95 x LEGO® Set",
+          "href": "/saudi-en/nike-air-max-95-x-lego-set-43025"
+        },
+        {
+          "text": "New Republic X-Wing Starfighter™",
+          "href": "/saudi-en/new-republic-x-wing-starfighter-75460"
+        },
+        {
+          "text": "The Razor Crest™",
+          "href": "/saudi-en/the-razor-crest-75447"
+        },
+        {
+          "text": "Grogu™ (Mandalorian Apprentice)",
+          "href": "/saudi-en/grogu-mandalorian-apprentice-75446"
+        },
+        {
+          "text": "McLaren MCL39 F1® Car",
+          "href": "/saudi-en/mclaren-mcl39-f1-car-42228"
+        },
+        {
+          "text": "Claude Monet – Bridge over a Pond of Water Lilies",
+          "href": "/saudi-en/claude-monet-bridge-over-a-pond-of-water-lilies-31220"
+        },
+        {
+          "text": "Winnie the Pooh",
+          "href": "/saudi-en/winnie-the-pooh-43300"
+        },
+        {
+          "text": "Magnolia Branches",
+          "href": "/saudi-en/magnolia-branches-11510"
+        },
+        {
+          "text": "F1 ACADEMY™ LEGO® Race Car",
+          "href": "/saudi-en/f1-academy-lego-race-car-77258"
+        },
+        {
+          "text": "Out of Stock Online",
+          "href": "(button)"
+        },
+        {
+          "text": "Soccer Ball",
+          "href": "/saudi-en/soccer-ball-43019"
+        },
+        {
+          "text": "Shop now",
+          "href": "/saudi-en/shop-by/interest/f1"
+        },
+        {
+          "text": "Race",
+          "href": "/saudi-en/mclaren-f1-team-mcl38-race-car-77251"
+        },
+        {
+          "text": "McLaren F1® Team MCL38 Race Car",
+          "href": "/saudi-en/mclaren-f1-team-mcl38-race-car-77251"
+        },
+        {
+          "text": "Race",
+          "href": "/saudi-en/oracle-red-bull-racing-rb20-f1-race-car-77243"
+        },
+        {
+          "text": "Oracle Red Bull Racing RB20 F1® Race Car",
+          "href": "/saudi-en/oracle-red-bull-racing-rb20-f1-race-car-77243"
+        },
+        {
+          "text": "Visa Cash App RB VCARB 01 F1® Race Car",
+          "href": "/saudi-en/visa-cash-app-rb-vcarb-01-f1-race-car-77246"
+        },
+        {
+          "text": "Race",
+          "href": "/saudi-en/ferrari-sf-24-f1-race-car-77242"
+        },
+        {
+          "text": "Ferrari SF-24 F1® Race Car",
+          "href": "/saudi-en/ferrari-sf-24-f1-race-car-77242"
+        },
+        {
+          "text": "Mercedes-AMG F1® W15 Race Car",
+          "href": "/saudi-en/mercedes-amg-f1-w15-race-car-77244"
+        },
+        {
+          "text": "Williams Racing FW46 F1® Race Car",
+          "href": "/saudi-en/williams-racing-fw46-f1-race-car-77249"
+        },
+        {
+          "text": "MoneyGram Haas F1® Team VF-24 Race Car",
+          "href": "/saudi-en/moneygram-haas-f1-team-vf-24-race-car-77250"
+        },
+        {
+          "text": "Aston Martin Aramco F1® AMR24 Race Car",
+          "href": "/saudi-en/aston-martin-aramco-f1-amr24-race-car-77245"
+        }
+      ],
+      "images": [
+        {
+          "alt": "Desktop banner",
+          "file": "Hero_Banner_Web_EN_1.jpg"
+        },
+        {
+          "alt": "lego thumbnail1",
+          "file": "QL-New-Tintinrocket.jpg"
+        },
+        {
+          "alt": "lego thumbnail2",
+          "file": "QL-Exclusive-Luigicar.jpg"
+        },
+        {
+          "alt": "lego thumbnail3",
+          "file": "QL-Bestseller-FerrariF1.jpg"
+        },
+        {
+          "alt": "lego thumbnail4",
+          "file": "QL-Hardtofind-Countach.jpg"
+        },
+        {
+          "alt": "lego thumbnail5",
+          "file": "QL-Cars-MSchumacher.jpg"
+        },
+        {
+          "alt": "lego thumbnail6",
+          "file": "QL-Vehicles-Offers.jpg"
+        },
+        {
+          "alt": "Ford Model T",
+          "file": "11376_p1.jpg"
+        },
+        {
+          "alt": "Ferrari F2004 & Michael Schumacher",
+          "file": "11375_p1.jpg"
+        },
+        {
+          "alt": "McLaren P1™",
+          "file": "42172_P1.jpg"
+        },
+        {
+          "alt": "Williams Racing FW14B & Nigel Mansell",
+          "file": "10353_P1.jpg"
+        },
+        {
+          "alt": "TIE Interceptor™",
+          "file": "75382_P1.jpg"
+        },
+        {
+          "alt": "LEGO Trending sets 1",
+          "file": "FC-Ferrari-77254.jpg"
+        },
+        {
+          "alt": "LEGO Trending sets 2",
+          "file": "FC-Porsche-42224.jpg"
+        },
+        {
+          "alt": "LEGO Trending sets 3",
+          "file": "FC-LEGOVan-60500.jpg"
+        },
+        {
+          "alt": "LEGO Trending sets 4",
+          "file": "FC-ModelT-11376.jpg"
+        },
+        {
+          "alt": "Desktop banner",
+          "file": "LEGO_ND96_Promo_Website.jpg"
+        },
+        {
+          "alt": "LEGO® Scuderia Ferrari HP Lewis Hamilton Helmet",
+          "file": "43022_p1_1.jpg"
+        },
+        {
+          "alt": "Nike Air Max 95 x LEGO® Set",
+          "file": "43025_p1.jpg"
+        },
+        {
+          "alt": "New Republic X-Wing Starfighter™",
+          "file": "75460_p1.jpg"
+        }
+      ],
+      "products": [
+        "Ford Model T",
+        "Ferrari F2004 & Michael Schumacher",
+        "McLaren P1™",
+        "Williams Racing FW14B & Nigel Mansell",
+        "TIE Interceptor™",
+        "Ninja Combat Vehicle",
+        "Ninja Vehicle Tree House Battle",
+        "Zane's Ultra Combiner Mech",
+        "Central Train Station",
+        "Lamborghini Countach 5000 Quattrovalvole",
+        "3 in 1 Construction Site and Vehicles",
+        "Travel Boat Adventure",
+        "Lunar Outpost® Moon Rover Space Vehicle",
+        "Interactive Adventure Train",
+        "Porsche GT4 e-Performance Race Car",
+        "Concorde",
+        "LEGO® Scuderia Ferrari HP Lewis Hamilton Helmet",
+        "Nike Air Max 95 x LEGO® Set",
+        "New Republic X-Wing Starfighter™",
+        "The Razor Crest™"
+      ]
+    },
+    {
+      "url": "https://elegoqa.me-retail.com/saudi-ar/",
+      "title": "الصفحة الرئيسية | متجر ليجو® الرسمي في السعودية",
+      "kind": "home",
+      "heading": "متجر LEGO® المعتمد في السعودية",
+      "links": [
+        {
+          "text": "تسوق الآن",
+          "href": "/saudi-ar/lego-2-for-25off"
+        },
+        {
+          "text": "عرض بنسبة 25%",
+          "href": "/saudi-ar/lego-2-for-25off"
+        },
+        {
+          "text": "جديد",
+          "href": "/saudi-ar/new"
+        },
+        {
+          "text": "حصري",
+          "href": "/saudi-ar/exclusive"
+        },
+        {
+          "text": "الأفضل مبيعاً",
+          "href": "/saudi-ar/bestsellers"
+        },
+        {
+          "text": "صعب العثور عليها",
+          "href": "/saudi-ar/shop-by/hard-to-find"
+        },
+        {
+          "text": "السيارات",
+          "href": "/saudi-ar/shop-by/interest/cars"
+        },
+        {
+          "text": "عروض",
+          "href": "/saudi-ar/lego-offers-sale"
+        },
+        {
+          "text": "شاهد الكل",
+          "href": "/saudi-ar/shop-by/interest/vehicles"
+        },
+        {
+          "text": "مرسيدس-اي إم جي G 63 ومرسيدس-اي إم جي SL 63",
+          "href": "/saudi-ar/mercedes-amg-g-63-and-mercedes-amg-sl-63-76924"
+        },
+        {
+          "text": "أضف لسلة التسوق",
+          "href": "(button)"
+        },
+        {
+          "text": "أضف لقائمة الرغبات",
+          "href": "void(0)"
+        },
+        {
+          "text": "لامبورغيني هوراكان تكنيكا",
+          "href": "/saudi-ar/lamborghini-huracan-tecnica-42161"
+        },
+        {
+          "text": "فاست أند فيريوس تويوتا سوبرا إم كي 4",
+          "href": "/saudi-ar/fast-and-furious-toyota-supra-mk4-42204"
+        },
+        {
+          "text": "بوقاتي بولايد",
+          "href": "/saudi-ar/bugatti-bolide-42151"
+        },
+        {
+          "text": "جمعة المكعبات",
+          "href": "/saudi-ar/ford-model-t-11376"
+        },
+        {
+          "text": "Ford Model T",
+          "href": "/saudi-ar/ford-model-t-11376"
+        },
+        {
+          "text": "اطلب مسبقاً",
+          "href": "(button)"
+        },
+        {
+          "text": "السيارة الرياضية متعددة الاستخدامات فورد برونكو®‎",
+          "href": "/saudi-ar/ford-bronco-suv-42213"
+        },
+        {
+          "text": "السيارة الفائقة Bugatti Chiron Pur Sport",
+          "href": "/saudi-ar/bugatti-chiron-pur-sport-hypercar-42222"
+        },
+        {
+          "text": "فايرهوك القرمزي™",
+          "href": "/saudi-ar/the-crimson-firehawk-75384"
+        },
+        {
+          "text": "ريمكس المروحية وشاحنة الإطفاء والغواصة",
+          "href": "/saudi-ar/helicopter-fire-truck-and-submarine-remix-60462"
+        },
+        {
+          "text": "سفينة القرصان الخاصة بفريق سبايدي",
+          "href": "/saudi-ar/team-spidey-pirate-ship-11208"
+        },
+        {
+          "text": "السيارة الخارقة الرمادية كونيقسيق يسكو ابسلوت",
+          "href": "/saudi-ar/koenigsegg-jesko-absolut-grey-hypercar-42173"
+        },
+        {
+          "text": "الشاحنة القلابة",
+          "href": "/saudi-ar/tipping-dump-truck-42203"
+        },
+        {
+          "text": "شفروليه كورفيت ستينقراي",
+          "href": "/saudi-ar/chevrolet-corvette-stingray-42205"
+        },
+        {
+          "text": "استون مارتن فالكري",
+          "href": "/saudi-ar/aston-martin-valkyrie-42208"
+        },
+        {
+          "text": "Ferrari F2004 وMichael Schumacher",
+          "href": "/saudi-ar/ferrari-f2004-and-michael-schumacher-11375"
+        },
+        {
+          "text": "الجرّافة الصفراء",
+          "href": "/saudi-ar/yellow-bulldozer-60466"
+        },
+        {
+          "text": "تسوق الآن",
+          "href": "/saudi-ar/shop-by/themes/lego-speed-champions"
+        },
+        {
+          "text": "تسوق الآن",
+          "href": "/saudi-ar/shop-by/themes/lego-technic"
+        },
+        {
+          "text": "تسوق الآن",
+          "href": "/saudi-ar/shop-by/themes/lego-city"
+        },
+        {
+          "text": "تسوق الآن",
+          "href": "/saudi-ar/shop-by/themes/lego-icons"
+        },
+        {
+          "text": "تسوق الآن",
+          "href": "/saudi-ar/buy-2-get-1-free"
+        },
+        {
+          "text": "شاهد الكل",
+          "href": "/saudi-ar/new"
+        },
+        {
+          "text": "المرجل: صفّ تحضير الجرعات السحرية",
+          "href": "/saudi-ar/cauldron-secret-potions-classroom-76464"
+        },
+        {
+          "text": "سفينة الهجوم من فئة الصياد",
+          "href": "/saudi-ar/venator-class-attack-cruiser-75441"
+        },
+        {
+          "text": "Jeep® Wrangler Rubicon SUV",
+          "href": "/saudi-ar/jeep-wrangler-rubicon-suv-42227"
+        },
+        {
+          "text": "New Republic X-Wing Starfighter™",
+          "href": "/saudi-ar/new-republic-x-wing-starfighter-75460"
+        },
+        {
+          "text": "مركبات التشييد 3 في 1",
+          "href": "/saudi-ar/3-in-1-construction-vehicles-10475"
+        },
+        {
+          "text": "صاروخ نظام الإقلاع الفضائي NASA Artemis",
+          "href": "/saudi-ar/nasa-artemis-space-launch-system-rocket-42221"
+        },
+        {
+          "text": "قارب ومروحية إنقاذ خفر السواحل",
+          "href": "/saudi-ar/coast-guard-rescue-boat-and-helicopter-60504"
+        },
+        {
+          "text": "ماري المحبوبة من فيلم قطط ذوات",
+          "href": "/saudi-ar/the-aristocats-adorable-marie-43286"
+        },
+        {
+          "text": "Dinosaur Spidey-Rex vs. Green Goblin",
+          "href": "/saudi-ar/dinosaur-spidey-rex-vs-green-goblin-10463"
+        },
+        {
+          "text": "المناطق الأحيائية الصغيرة",
+          "href": "/saudi-ar/mini-biomes-21589"
+        },
+        {
+          "text": "منزل لونا لافغوود",
+          "href": "/saudi-ar/luna-lovegoods-house-76467"
+        },
+        {
+          "text": "آلي جندي الصدمات المستنسخ",
+          "href": "/saudi-ar/clone-shock-trooper-mech-75448"
+        },
+        {
+          "text": "Sally's Flowerpot",
+          "href": "/saudi-ar/sallys-flowerpot-43288"
+        },
+        {
+          "text": "Scuderia Ferrari HP Lewis Hamilton Helmet",
+          "href": "/saudi-ar/scuderia-ferrari-hp-lewis-hamilton-helmet-43022"
+        },
+        {
+          "text": "سبايدي: المركبات تحت الماء",
+          "href": "/saudi-ar/spidey-underwater-vehicles-11207"
+        },
+        {
+          "text": "عرض أزياء مدينة هارت ليك سيتي",
+          "href": "/saudi-ar/heartlake-city-fashion-show-42685"
+        },
+        {
+          "text": "بيل وتيانا الصغيرتان مع القلعة",
+          "href": "/saudi-ar/mini-belle-and-tiana-with-castle-43291"
+        },
+        {
+          "text": "The Goblet of Fire™ Figures",
+          "href": "/saudi-ar/the-goblet-of-fire-figures-40791"
+        },
+        {
+          "text": "الديناصور الشرس",
+          "href": "/saudi-ar/fierce-dinosaur-31379"
+        },
+        {
+          "text": "تسوق الآن",
+          "href": "/saudi-ar/shop-by/interest/f1"
+        },
+        {
+          "text": "بيكاتشو وكرة بوكيمون",
+          "href": "/saudi-ar/pikachu-and-poke-ball-72152"
+        },
+        {
+          "text": "سباق",
+          "href": "/saudi-ar/mclaren-f1-team-mcl38-race-car-77251"
+        },
+        {
+          "text": "سيارة السباق McLaren F1® Team MCL38",
+          "href": "/saudi-ar/mclaren-f1-team-mcl38-race-car-77251"
+        },
+        {
+          "text": "باقة التوليب",
+          "href": "/saudi-ar/tulip-bouquet-11501"
+        },
+        {
+          "text": "ستيتش",
+          "href": "/saudi-ar/stitch-43249"
+        }
+      ],
+      "images": [
+        {
+          "alt": "Desktop banner",
+          "file": "Hero_Banner_Web_AR.jpg"
+        },
+        {
+          "alt": "lego icon 1",
+          "file": "QL-New-Tintinrocket.jpg"
+        },
+        {
+          "alt": "lego icon 2",
+          "file": "QL-Exclusive-Luigicar.jpg"
+        },
+        {
+          "alt": "lego icon 3",
+          "file": "QL-Bestseller-FerrariF1.jpg"
+        },
+        {
+          "alt": "lego icon 4",
+          "file": "QL-Hardtofind-Countach.jpg"
+        },
+        {
+          "alt": "lego icon 5",
+          "file": "QL-Cars-MSchumacher.jpg"
+        },
+        {
+          "alt": "lego icon 6",
+          "file": "QL-Vehicles-Offers.jpg"
+        },
+        {
+          "alt": "مرسيدس-اي إم جي G 63 ومرسيدس-اي إم جي SL 63",
+          "file": "76924_P1.jpg"
+        },
+        {
+          "alt": "لامبورغيني هوراكان تكنيكا",
+          "file": "42161_P1.jpg"
+        },
+        {
+          "alt": "فاست أند فيريوس تويوتا سوبرا إم كي 4",
+          "file": "42204_P1.jpg"
+        },
+        {
+          "alt": "بوقاتي بولايد",
+          "file": "217157308_1_.jpg"
+        },
+        {
+          "alt": "Ford Model T",
+          "file": "11376_p1.jpg"
+        },
+        {
+          "alt": "مجموعات مميزة 1",
+          "file": "FC-Ferrari-77254.jpg"
+        },
+        {
+          "alt": "مجمعوعات مميزة 2",
+          "file": "FC-Porsche-42224.jpg"
+        },
+        {
+          "alt": "مجموعات مميزة 3",
+          "file": "FC-LEGOVan-60500.jpg"
+        },
+        {
+          "alt": "مجموعات مميزة 4",
+          "file": "FC-ModelT-11376.jpg"
+        },
+        {
+          "alt": "Desktop banner",
+          "file": "LEGO_ND96_Promo_Website.jpg"
+        },
+        {
+          "alt": "Ford Model T",
+          "file": "11376_p1.jpg"
+        },
+        {
+          "alt": "Desktop banner",
+          "file": "HB-F1-Vehicles26-Desktop.jpg"
+        },
+        {
+          "alt": "Desktop banner",
+          "file": "Retiring-sets-vehicles-desktop.jpg"
+        }
+      ],
+      "products": [
+        "مرسيدس-اي إم جي G 63 ومرسيدس-اي إم جي SL 63",
+        "لامبورغيني هوراكان تكنيكا",
+        "فاست أند فيريوس تويوتا سوبرا إم كي 4",
+        "بوقاتي بولايد",
+        "Ford Model T",
+        "السيارة الرياضية متعددة الاستخدامات فورد برونكو®‎",
+        "السيارة الفائقة Bugatti Chiron Pur Sport",
+        "فايرهوك القرمزي™",
+        "ريمكس المروحية وشاحنة الإطفاء والغواصة",
+        "سفينة القرصان الخاصة بفريق سبايدي",
+        "السيارة الخارقة الرمادية كونيقسيق يسكو ابسلوت",
+        "الشاحنة القلابة",
+        "شفروليه كورفيت ستينقراي",
+        "استون مارتن فالكري",
+        "Ferrari F2004 وMichael Schumacher",
+        "الجرّافة الصفراء",
+        "المرجل: صفّ تحضير الجرعات السحرية",
+        "سفينة الهجوم من فئة الصياد",
+        "Jeep® Wrangler Rubicon SUV",
+        "New Republic X-Wing Starfighter™"
+      ]
+    }
+  ],
+  "ai": {
+    "understanding": {
+      "summary": "The feature is the home page of the LEGO® KSA Certified Store (QA, /saudi-en/ and /saudi-ar/) and everything you can reach from it. The header has the language switch, the logo, the SHOP BY / EXCLUSIVE / NEW menu, search, wishlist, mini cart and the account menu. The body has the hero banner, the quick-link tiles, product carousels with Add to Cart / PreOrder / Add to Wish List, promo banners with 'Shop now' and the 'Read All About It' articles. The footer has CMS links, the newsletter form and store/social links. Each link and button must open the correct page, carousels must scroll both ways, and everything must work the same way in Arabic.",
+      "rules": [
+        {
+          "id": "R1",
+          "text": "Clicking 'العربية' in the top bar opens /saudi-ar/ with heading 'متجر LEGO® المعتمد في السعودية'. The whole site is in Arabic and laid out right-to-left: menu, search placeholder, banner buttons and tiles are all mirrored.",
+          "quote": "if we clicked on Arabic language word ... The whole website will converted into a Arabic language"
+        },
+        {
+          "id": "R2",
+          "text": "Clicking 'English' on the Arabic site opens /saudi-en/ with heading 'LEGO® KSA CERTIFIED STORE' and all texts back in English.",
+          "quote": "if a user wanted to see the website in English so he just wanted to click on a English word"
+        },
+        {
+          "id": "R3",
+          "text": "Switching language keeps the same login state and the same cart count (for example cart (3) stays (3)).",
+          "quote": "(implied)"
+        },
+        {
+          "id": "R4",
+          "text": "The header shows the LEGO logo and three menu items: SHOP BY, EXCLUSIVE and NEW. Clicking the logo ('store logo') from any page opens the home page /saudi-en/.",
+          "quote": "top side it shows the Lego icon ... three categories are there shop by exclusive and new ... just have to click on a left side Uh Lego Uh logo"
+        },
+        {
+          "id": "R5",
+          "text": "Clicking SHOP BY opens a panel with the subcategories Themes, Interests, Age, Price, LEGO® Merchandise, Occasions, Hard to find, Retiring Soon and Coming soon. The panel shows readable content, not an empty or white area.",
+          "quote": "If I clicked on Shopify it shows the subcategory as a theme interest age Price Lego merchandise"
+        },
+        {
+          "id": "R6",
+          "text": "Clicking a SHOP BY subcategory (for example Themes) shows its child list (Architecture, Batman™, BrickHeadz ...). Clicking ANY child opens its category page: the heading matches the child name, the breadcrumb is Home > Shop by > [subcategory], and products are listed (for example Architecture → /saudi-en/shop-by/themes/lego-architecture, 11 products).",
+          "quote": "user if clicked on any of the Sub category like architecture It will ended on a product listing page or a category page"
+        },
+        {
+          "id": "R7",
+          "text": "EXCLUSIVE and NEW have no subcategory panel. Clicking them goes straight to their category page.",
+          "quote": "inside the exclusion you there is no any subcategory"
+        },
+        {
+          "id": "R8",
+          "text": "Clicking the search icon opens the 'Enter Keyword or Item' field. Typing 1 or 2 characters returns no search and no suggestions.",
+          "quote": "if we add two letters it Uh search anything we required to at least add three characters"
+        },
+        {
+          "id": "R9",
+          "text": "After 3 or more characters (text or part of an item number), a suggestion box appears with matching products (image, name, price), a 'View All' link with the count, and 'Search For' suggestions.",
+          "quote": "at least we can add three digits then only it will search ... it also search given some suggestions"
+        },
+        {
+          "id": "R10",
+          "text": "Clicking ANY product or item-number suggestion opens that product's page (for example '416 97' → /saudi-en/turtle-protection-vehicle-41697).",
+          "quote": "if any user clicked over there it will open that particular"
+        },
+        {
+          "id": "R11",
+          "text": "The price shown for a product in the search suggestions matches the price on its product page.",
+          "quote": "(implied)"
+        },
+        {
+          "id": "R12",
+          "text": "Once something is typed in the search field, a cross ('Clear Field') appears on the right. Clicking it empties the field and closes the suggestions.",
+          "quote": "cross symbol icon is there for clear field When user clicked on it it will clear the Fields"
+        },
+        {
+          "id": "R13",
+          "text": "Clicking the heart icon ('Wishlist N items') opens /saudi-en/wishlist/ and shows the saved products. The item count in the header matches the number of products on the wishlist page.",
+          "quote": "I clicked on heart symbol Which is a wish list okay it will directly land it on a wishlist page"
+        },
+        {
+          "id": "R14",
+          "text": "Clicking the cart icon ('My Cart N items') opens the mini cart. It lists the products in the cart with Qty and Remove, plus 'Checkout Securely' and 'View and Edit Cart'. The 'N Items in Cart' text matches the header badge. 'Close' closes the mini cart and you stay on the same page.",
+          "quote": "Beside this wish list it is a cart icon So a mini card it is opening"
+        },
+        {
+          "id": "R15",
+          "text": "When logged in, the account icon opens a menu with 'You are now logged in as: [first last]', MY ACCOUNT and LOGOUT. 'My Account' opens /saudi-en/customer/account/.",
+          "quote": "After sign in if we click on Same on the type account and clicked on my account It moves to the my account page"
+        },
+        {
+          "id": "R16",
+          "text": "Clicking Logout opens /saudi-en/customer/account/logoutSuccess/ ('You are signed out'). Afterwards the account icon offers 'Sign In' instead of the logged-in menu.",
+          "quote": "You just log out"
+        },
+        {
+          "id": "R17",
+          "text": "When logged out, 'Sign In' opens the Account login page with Email, Password (with 'Show Password'), 'Sign In', 'Forgot Your Password?' and 'Register'. Valid credentials log you in and send you back to the home page.",
+          "quote": "we have to put email address and password and clicked on sign in So it will sign in"
+        },
+        {
+          "id": "R18",
+          "text": "Signing in with a wrong password or empty fields shows an error, and you stay logged out on the login page.",
+          "quote": "(implied)"
+        },
+        {
+          "id": "R19",
+          "text": "In the hero banner, both 'Shop now' and '25% Offer' open the category page '2 FOR 25% OFF' (/saudi-en/lego-2-for-25off).",
+          "quote": "one is a shop now button And 25% offer ... check it is redirecting in a proper page or not"
+        },
+        {
+          "id": "R20",
+          "text": "Each quick-link tile (New, Exclusive, Bestsellers, Hard to find, Vehicles, Offers) opens its own category page: /new, /exclusive, /bestsellers, /shop-by/hard-to-find, /shop-by/interest/cars and /lego-offers-sale.",
+          "quote": "these are the some category like a new exclusive best of hard to find and vehicle"
+        }
+      ],
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "The 'Turtle Protection Vehicle' search suggestion shows price 58, but the product page shows SAR 99. Is one of these a sale or special price, or is this a bug? Which price is correct?",
+          "why": "It decides whether R11 (suggestion price = product page price) is a valid check or a known difference."
+        },
+        {
+          "id": "Q2",
+          "text": "The 'Vehicles' quick-link tile goes to /saudi-en/shop-by/interest/cars, but the Vehicles section's 'View All' goes to /saudi-en/shop-by/interest/vehicles (373 products). Should both open the same category?",
+          "why": "The expected landing page for R20 and R21 depends on the answer."
+        },
+        {
+          "id": "Q3",
+          "text": "The Arabic home page shows different products in the Vehicles carousel than the English one (for example Mercedes-AMG G 63 and Lamborghini Huracán vs Ford Model T and McLaren P1™), and in the screenshot it shows 'تسجيل الدخول' (Sign in) while the English site was logged in as test test. Should content and login carry over between EN and AR?",
+          "why": "Without this we can't tell whether the Arabic checks (R3, R34) should expect the same data and session or are allowed to differ."
+        },
+        {
+          "id": "Q4",
+          "text": "What should 'PreOrder' do: add to cart with a pre-order note, open a separate flow, or ask the user to log in? And when a logged-out user clicks 'Add to Wish List', should they be sent to Sign In?",
+          "why": "R23 and R25 need a specific expected result for these buttons."
+        },
+        {
+          "id": "Q5",
+          "text": "In the SHOP BY screenshot the dropdown panel looks blank/white while it opens. Is that only an animation, or a rendering defect? Also, you called 'Read All About It' 'not fully developed'. Which of its parts are in scope now?",
+          "why": "It sets the scope and pass criteria for R5 and R28."
+        }
+      ]
+    },
+    "answers": {
+      "Q1": "product page price is a valid",
+      "Q2": "No, As per redirection it open different category",
+      "Q3": "NO Data show in En or Ar will be different it will configure from Admin. ",
+      "Q4": "Pre-order Item has date on product details page. \nPre-order item we can order but it delivered on the date which mention in product details page. ",
+      "Q5": "Rendering effect ... \nShop by has different sub catergories inside it."
+    },
+    "checks": [
+      {
+        "id": "C1",
+        "title": "Newsletter 'Sign Up for Our Newsletter:' field: submit it empty, with an invalid email (e.g. 'test@', 'abc'), with an already-subscribed email and with a very long email, then click 'Subscribe'",
+        "why": "The tester only tried the happy path and saw a 'thank you' message. Missing validation or duplicate handling lets junk data in and leaves users without feedback. Check that the message is shown in both English and Arabic."
+      },
+      {
+        "id": "C2",
+        "title": "Contact Us form (/saudi-en/contact): click 'Submit' with Name, Email, Phone Number and 'What’s on your mind?' empty, then with an invalid email, letters in Phone Number and a very long message",
+        "why": "In the recording the fields were only clicked, never filled or submitted. Each required field needs a clear validation message, and a valid submit must show a success message."
+      },
+      {
+        "id": "C3",
+        "title": "Search 'Enter Keyword or Item': test a term with no results, special characters and spaces (e.g. '<>', '  416  '), Arabic text on /saudi-ar/, and press Enter to open the full results page",
+        "why": "Only '416' and 'qw' were tried. A no-results state, input handling and the results page reached with Enter are common failure points, and a script-like input can reveal an XSS problem."
+      },
+      {
+        "id": "C4",
+        "title": "Broken links and images: check every home page and footer link (social icons, 'Google Store', 'Apple Store', Aramex tracking, 'Replace missing parts') and look for missing images. The top bar already ",
+        "why": "The recording shows 404.png in the announcement bar, and the FAQ link 'Replace missing parts' points to /en-us/service/replacementparts/, which looks like a different site. The footer links 'Delivery and Returns', 'FAQ's' and 'Replacement Parts and Instructions' on Wishlist and My Account all go to /saudi-en/, the home page. External links should open the correct target, ideally in a new tab."
+      },
+      {
+        "id": "C5",
+        "title": "Wishlist limit: with 20/20 items, the 'Wishlist is Full' popup and 'Manage wishlist' work. After removing one item, 'Add to Wish List' works again and the header count updates",
+        "why": "The tester hit the 20-product limit (step 51) but did not check what happens next. Counters drifting out of sync between the header, the popup and /saudi-en/wishlist/ is a common bug."
+      },
+      {
+        "id": "C6",
+        "title": "Product carousels and promo cards: 'Add to Cart' updates the mini cart count, 'PreOrder' behaves differently (label/message), 'Out of Stock Online'/'Notify me' products cannot be added to the cart, an",
+        "why": "The tester said Add to Cart and PreOrder 'have different meanings' but never tested either. Wrong stock or preorder handling directly affects orders."
+      },
+      {
+        "id": "C7",
+        "title": "Mobile and tablet layout: check the header menu, search, mini cart, swipe on the carousels and the mobile hero banner (Hero_Banner_Mobile_EN_1.jpg) at about 375px and 768px, in English and in Arabic R",
+        "why": "The site has separate mobile banner images, so mobile is clearly in scope, but the walkthrough was desktop only. RTL layout often breaks only on small screens."
+      },
+      {
+        "id": "C8",
+        "title": "Basic <token>: you can reach and use the menu, search, carousel arrows, FAQ questions and the mini cart 'Close' button with the keyboard only, the focus outline is visible, images have meaningfu",
+        "why": "Generic alt texts like 'lego thumbnail1' and 'Desktop banner' and icon-only buttons are a problem for screen-reader users. Keyboard access to dropdowns and carousels often fails."
+      }
+    ],
+    "chosenChecks": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8"
+    ],
+    "feedback": []
+  },
+  "testCases": [
+    "TC-HOME-LANGUAGESWIT-001",
+    "TC-HOME-LANGUAGESWIT-002",
+    "TC-HOME-LANGUAGESWIT-003",
+    "TC-HOME-LANGUAGESWIT-004",
+    "TC-HOME-HEADER-001",
+    "TC-HOME-MAINMENU-001",
+    "TC-HOME-MAINMENU-002",
+    "TC-HOME-MAINMENU-003",
+    "TC-HOME-MAINMENU-004",
+    "TC-HOME-SEARCH-001",
+    "TC-HOME-SEARCH-002",
+    "TC-HOME-SEARCH-003",
+    "TC-HOME-SEARCH-004",
+    "TC-HOME-SEARCH-005",
+    "TC-SEARCH-GEN-001",
+    "TC-SEARCH-GEN-002",
+    "TC-HOME-SEARCH-006",
+    "TC-WISHLIST-HEADER-001",
+    "TC-HOME-MINICART-001",
+    "TC-ACCOUNT-ACCOUNTMENU-001",
+    "TC-ACCOUNT-ACCOUNTMENU-002",
+    "TC-LOGIN-ACCOUNTMENU-001",
+    "TC-LOGIN-ACCOUNTMENU-002",
+    "TC-LOGIN-ACCOUNTMENU-003",
+    "TC-HOME-HEROBANNER-001",
+    "TC-HOME-PROMOBANNERS-001",
+    "TC-HOME-QUICKLINKS-001",
+    "TC-HOME-PRODUCTCAROU-001",
+    "TC-HOME-LANGUAGESWIT-005",
+    "TC-HOME-NEWSLETTER-001"
+  ]
+}

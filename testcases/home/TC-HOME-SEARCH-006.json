@@ -1,0 +1,30 @@
+{
+  "id": "TC-HOME-SEARCH-006",
+  "title": "Arabic search on /saudi-ar/",
+  "scenario": "Search with Arabic text and with an item number works on the Arabic site and opens Arabic pages",
+  "description": "Manual because the Arabic search field label was not captured in the steps (shot-3 shows placeholder 'أدخل الكلمة الرئيسية أو العنصر').",
+  "page": "home",
+  "feature": "search",
+  "priority": "p2",
+  "suites": [
+    "regression"
+  ],
+  "automation": "manual",
+  "risk": "none",
+  "riskBy": "ai",
+  "technique": "equivalence",
+  "steps": [
+    "Open /saudi-ar/",
+    "Type an Arabic product word, e.g. 'لامبورغيني', into the search field",
+    "Check that suggestions appear in Arabic, right-aligned",
+    "Click a suggestion and check that the /saudi-ar/ product page opens",
+    "Repeat with '416' and with 2 characters (no suggestions)"
+  ],
+  "testData": {
+    "arabicQuery": "لامبورغيني"
+  },
+  "expected": "Arabic search behaves like English search and stays on /saudi-ar/.",
+  "source": "feature-recording",
+  "recording": "docs/features/tour-home/2026-12-21-cvlhhf/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: C3, R1. Plan: specs/language-switch.plan.md scenario 1.17. Needs a person to verify."
+}

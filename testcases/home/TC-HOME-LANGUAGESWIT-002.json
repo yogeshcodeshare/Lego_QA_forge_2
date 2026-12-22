@@ -1,0 +1,28 @@
+{
+  "id": "TC-HOME-LANGUAGESWIT-002",
+  "title": "Arabic site is laid out right-to-left and fully translated",
+  "scenario": "All header, hero, tiles, carousels and footer on /saudi-ar/ are mirrored (RTL) and have no English leftovers",
+  "description": "A person has to judge the mirroring. On shot-3 the logo is on the right, the menu reads 'تسوق حسب حصري جديد', the tiles start with 'جديد' on the right and the hero buttons are swapped.",
+  "page": "home",
+  "feature": "language-switch",
+  "priority": "p1",
+  "suites": [
+    "regression"
+  ],
+  "automation": "manual",
+  "risk": "none",
+  "riskBy": "ai",
+  "technique": "positive",
+  "steps": [
+    "Open /saudi-ar/",
+    "Check that the LEGO logo and the menu 'تسوق حسب', 'حصري', 'جديد' sit on the right and search, wishlist and cart sit on the left",
+    "Check that the search placeholder is in Arabic",
+    "Check that the hero buttons 'تسوق الآن' and 'عرض بنسبة 25%' and the six tiles (جديد ... عروض) run right-to-left",
+    "Scroll through the carousels, promo banners, 'Read All About It' and the footer, and note any untranslated English text (except product names that are configured in English) and any element that is not mirrored",
+    "Check that carousel arrows point the right way for RTL"
+  ],
+  "expected": "Everything is right-to-left and in Arabic. Arrows and alignment are mirrored correctly.",
+  "source": "feature-recording",
+  "recording": "docs/features/tour-home/2026-12-21-cvlhhf/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R1. Plan: specs/language-switch.plan.md scenario 1.2. Needs a person to verify."
+}

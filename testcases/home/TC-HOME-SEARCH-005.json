@@ -1,0 +1,30 @@
+{
+  "id": "TC-HOME-SEARCH-005",
+  "title": "'Clear Field' empties the search and closes suggestions",
+  "scenario": "After typing, the cross appears. Clicking it clears the field and the suggestion box closes",
+  "page": "home",
+  "feature": "search",
+  "priority": "p1",
+  "suites": [
+    "regression"
+  ],
+  "automation": "automated",
+  "risk": "none",
+  "riskBy": "ai",
+  "technique": "state",
+  "spec": "tests/home/tc-home-search-005.spec.ts",
+  "steps": [
+    "Open /saudi-en/",
+    "Type '416' into 'Enter Keyword or Item'",
+    "Check that suggestions and the 'Clear Field' cross are shown",
+    "Click 'Clear Field'",
+    "Check that the field is empty (placeholder 'Enter Keyword or Item' visible) and suggestions are gone"
+  ],
+  "testData": {
+    "query": "416"
+  },
+  "expected": "Field is cleared and suggestions close.",
+  "source": "feature-recording",
+  "recording": "docs/features/tour-home/2026-12-21-cvlhhf/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R12. Plan: specs/language-switch.plan.md scenario 1.14. Playwright code generated from the plan (rule-based)."
+}

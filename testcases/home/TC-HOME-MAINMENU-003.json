@@ -1,0 +1,27 @@
+{
+  "id": "TC-HOME-MAINMENU-003",
+  "title": "Another Themes child (City) opens its own category",
+  "scenario": "Any child of a SHOP BY subcategory, not only Architecture, opens a matching category page with products",
+  "description": "City is used as a second representative from the Themes list in the recording.",
+  "page": "home",
+  "feature": "main-menu",
+  "priority": "p1",
+  "suites": [
+    "regression"
+  ],
+  "automation": "automated",
+  "risk": "none",
+  "riskBy": "ai",
+  "technique": "equivalence",
+  "spec": "tests/home/tc-home-mainmenu-003.spec.ts",
+  "steps": [
+    "Open /saudi-en/",
+    "Click SHOP BY, then 'Themes', then 'City'",
+    "Check that a category page with heading 'City' opens, the breadcrumb shows Shop by > Themes, and products are listed",
+    "Repeat with a few other children (e.g. Classic, DUPLO®) and with children under Interests and Age"
+  ],
+  "expected": "Each child opens its own category with matching heading and products.",
+  "source": "feature-recording",
+  "recording": "docs/features/tour-home/2026-12-21-cvlhhf/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R6. Plan: specs/language-switch.plan.md scenario 1.8. Playwright code generated from the plan (rule-based)."
+}

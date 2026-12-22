@@ -1,0 +1,30 @@
+{
+  "id": "TC-SEARCH-GEN-002",
+  "title": "Search with special characters and surrounding spaces",
+  "scenario": "'<>' is not executed or broken, and '  416  ' is trimmed and still finds products",
+  "page": "search",
+  "feature": "search",
+  "priority": "p2",
+  "suites": [
+    "regression"
+  ],
+  "automation": "automated",
+  "risk": "none",
+  "riskBy": "ai",
+  "technique": "negative",
+  "spec": "tests/search/tc-search-gen-002.spec.ts",
+  "steps": [
+    "Open /saudi-en/",
+    "Type '<>' and press Enter, then check that the search page opens safely and the text is shown escaped",
+    "Type '  416  ' into 'Enter Keyword or Item'",
+    "Check that suggestions appear like for '416'"
+  ],
+  "testData": {
+    "special": "<>",
+    "spaced": "  416  "
+  },
+  "expected": "No script or page error for '<>'. Spaces are ignored for '  416  '.",
+  "source": "feature-recording",
+  "recording": "docs/features/tour-home/2026-12-21-cvlhhf/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: C3. Plan: specs/language-switch.plan.md scenario 1.16. Playwright code generated from the plan (rule-based)."
+}

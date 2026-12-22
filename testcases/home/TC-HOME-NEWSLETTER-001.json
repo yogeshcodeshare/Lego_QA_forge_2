@@ -1,0 +1,31 @@
+{
+  "id": "TC-HOME-NEWSLETTER-001",
+  "title": "Newsletter refuses empty and invalid emails",
+  "scenario": "'Subscribe' with an empty field, 'test@' or 'abc' shows a validation error and does not subscribe",
+  "page": "home",
+  "feature": "newsletter",
+  "priority": "p1",
+  "suites": [
+    "regression"
+  ],
+  "automation": "automated",
+  "risk": "destructive",
+  "riskBy": "rules",
+  "technique": "negative",
+  "spec": "tests/home/tc-home-newsletter-001.spec.ts",
+  "steps": [
+    "Open /saudi-en/ and scroll to the footer",
+    "Click 'Subscribe' with 'Sign Up for Our Newsletter:' empty",
+    "Enter 'test@' and click 'Subscribe'",
+    "Enter 'abc' and click 'Subscribe'",
+    "Each time, check that there is a field error and no thank-you message"
+  ],
+  "testData": {
+    "bad1": "test@",
+    "bad2": "abc"
+  },
+  "expected": "Validation errors, nothing is sent.",
+  "source": "feature-recording",
+  "recording": "docs/features/tour-home/2026-12-21-cvlhhf/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: C1. Plan: specs/language-switch.plan.md scenario 1.30. Playwright code generated from the plan (rule-based)."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "TC-LOGIN-ACCOUNTMENU-002",
+  "title": "Sign in with a wrong password is refused",
+  "scenario": "A wrong password shows an error and the user stays logged out",
+  "page": "login",
+  "feature": "account-menu",
+  "priority": "p1",
+  "suites": [
+    "regression"
+  ],
+  "automation": "automated",
+  "risk": "none",
+  "riskBy": "ai",
+  "technique": "negative",
+  "spec": "tests/login/tc-login-accountmenu-002.spec.ts",
+  "steps": [
+    "Open /saudi-en/ and click 'Sign In'",
+    "Enter a valid email and a wrong password",
+    "Click 'Sign In'",
+    "Check that an error is shown, you stay on the login page, and /saudi-en/customer/account/ still redirects to login"
+  ],
+  "testData": {
+    "email": "<test account email>",
+    "wrongPassword": "Wrong#Pass123"
+  },
+  "expected": "Error message, no login.",
+  "source": "feature-recording",
+  "recording": "docs/features/tour-home/2026-12-21-cvlhhf/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R18. Plan: specs/language-switch.plan.md scenario 1.23. Playwright code generated from the plan (rule-based)."
+}
