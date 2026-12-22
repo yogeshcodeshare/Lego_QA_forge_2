@@ -1,0 +1,32 @@
+{
+  "id": "TC-HOME-LANGUAGESWIT-004",
+  "title": "Language switch keeps login state and cart count",
+  "scenario": "A logged-in user with items in the cart switches EN → AR → EN, and the login and cart count stay the same",
+  "description": "On shot-3 the Arabic header shows 'تسجيل الدخول' and no cart count right after switching while logged in as test test with cart (3). Shot-4 later shows (3). Confirm with the PO: the Q3 answer says EN/AR content is configured separately, but R3 requires the same login and cart.",
+  "page": "home",
+  "feature": "language-switch",
+  "priority": "p1",
+  "suites": [
+    "regression"
+  ],
+  "automation": "manual",
+  "risk": "none",
+  "riskBy": "ai",
+  "technique": "state",
+  "steps": [
+    "Sign in as the test user on /saudi-en/ (cart has 3 items)",
+    "Note the cart badge (3) and the account menu 'You are now logged in as: test test'",
+    "Click 'العربية'",
+    "Check that the Arabic header still shows the user as logged in (not 'تسجيل الدخول') and the cart badge shows (3)",
+    "Reload /saudi-ar/ and check again",
+    "Click 'English' and check login and cart (3) once more"
+  ],
+  "testData": {
+    "email": "<test account email>",
+    "password": "<test account password>"
+  },
+  "expected": "Login state and cart count are the same in both languages.",
+  "source": "feature-recording",
+  "recording": "docs/features/tour-home/2026-12-21-cvlhhf/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R3. Plan: specs/language-switch.plan.md scenario 1.4. Known bug: Right after switching to Arabic, the header shows 'تسجيل الدخول' (Sign in) and no cart count, although the user is logged in on English (shot-3). (test checks the expected behaviour; marked test.fail). Needs a person to verify."
+}

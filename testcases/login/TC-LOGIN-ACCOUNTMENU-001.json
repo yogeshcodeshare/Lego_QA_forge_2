@@ -1,0 +1,32 @@
+{
+  "id": "TC-LOGIN-ACCOUNTMENU-001",
+  "title": "Sign in with valid credentials",
+  "scenario": "The login page has all its elements, and valid credentials log in and return to the home page",
+  "page": "login",
+  "feature": "account-menu",
+  "priority": "p0",
+  "suites": [
+    "sanity",
+    "smoke",
+    "regression"
+  ],
+  "automation": "automated",
+  "risk": "destructive",
+  "riskBy": "rules",
+  "technique": "positive",
+  "spec": "tests/login/tc-login-accountmenu-001.spec.ts",
+  "steps": [
+    "Open /saudi-en/ while logged out and click 'Sign In'",
+    "Check that the Account page shows Email, Password, 'Show Password', 'Sign In', 'Forgot Your Password?', 'Register'",
+    "Enter valid email and password and click 'Sign In'",
+    "Check that /saudi-en/ opens and the account page is reachable"
+  ],
+  "testData": {
+    "email": "<test account email>",
+    "password": "<test account password>"
+  },
+  "expected": "The user is logged in and back on the home page.",
+  "source": "feature-recording",
+  "recording": "docs/features/tour-home/2026-12-21-cvlhhf/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R17. Plan: specs/language-switch.plan.md scenario 1.22. Playwright code generated from the plan (rule-based)."
+}

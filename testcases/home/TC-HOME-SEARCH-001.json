@@ -1,0 +1,33 @@
+{
+  "id": "TC-HOME-SEARCH-001",
+  "title": "Search starts only from 3 characters",
+  "scenario": "2 characters show no suggestions; 3 characters show suggestions",
+  "description": "Tester: the search needs at least three characters.",
+  "page": "home",
+  "feature": "search",
+  "priority": "p0",
+  "suites": [
+    "smoke",
+    "regression"
+  ],
+  "automation": "automated",
+  "risk": "none",
+  "riskBy": "ai",
+  "technique": "boundary",
+  "spec": "tests/home/tc-home-search-001.spec.ts",
+  "steps": [
+    "Open /saudi-en/",
+    "Click the search icon and type '41' into 'Enter Keyword or Item'",
+    "Check that no suggestion box appears",
+    "Type '416'",
+    "Check that suggestions appear with 'Products', 'View All' and 'Search For'"
+  ],
+  "testData": {
+    "twoChars": "41",
+    "threeChars": "416"
+  },
+  "expected": "No suggestions for 2 characters; suggestions appear at 3.",
+  "source": "feature-recording",
+  "recording": "docs/features/tour-home/2026-12-21-cvlhhf/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R8, R9. Plan: specs/language-switch.plan.md scenario 1.10. Playwright code generated from the plan (rule-based)."
+}

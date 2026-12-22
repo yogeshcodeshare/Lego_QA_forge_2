@@ -1,0 +1,29 @@
+{
+  "id": "TC-HOME-HEROBANNER-001",
+  "title": "Hero banner 'Shop now' and '25% Offer' open '2 FOR 25% OFF'",
+  "scenario": "Both hero buttons open /saudi-en/lego-2-for-25off with products",
+  "page": "home",
+  "feature": "hero-banner",
+  "priority": "p0",
+  "suites": [
+    "sanity",
+    "smoke",
+    "regression"
+  ],
+  "automation": "automated",
+  "risk": "none",
+  "riskBy": "ai",
+  "technique": "positive",
+  "spec": "tests/home/tc-home-herobanner-001.spec.ts",
+  "steps": [
+    "Open /saudi-en/",
+    "Click 'Shop now' in the hero banner",
+    "Check that '2 FOR 25% OFF' (/saudi-en/lego-2-for-25off) opens with products",
+    "Click 'store logo', then click '25% Offer'",
+    "Check the same page opens"
+  ],
+  "expected": "Both buttons open the 2 FOR 25% OFF category.",
+  "source": "feature-recording",
+  "recording": "docs/features/tour-home/2026-12-21-cvlhhf/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R19. Plan: specs/language-switch.plan.md scenario 1.25. Playwright code generated from the plan (rule-based)."
+}

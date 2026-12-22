@@ -1,0 +1,32 @@
+{
+  "id": "TC-HOME-SEARCH-004",
+  "title": "Suggestion price matches the product page price",
+  "scenario": "The price shown in search suggestions equals the price on the product page (SAR 99 for Turtle Protection Vehicle)",
+  "description": "Q1 answer: the product page price is the valid one.",
+  "page": "home",
+  "feature": "search",
+  "priority": "p1",
+  "suites": [
+    "regression"
+  ],
+  "automation": "automated",
+  "risk": "none",
+  "riskBy": "ai",
+  "technique": "equivalence",
+  "spec": "tests/home/tc-home-search-004.spec.ts",
+  "steps": [
+    "Open /saudi-en/",
+    "Type '41697' into 'Enter Keyword or Item'",
+    "Note the price of 'Turtle Protection Vehicle' in the suggestions",
+    "Click 'Turtle Protection Vehicle'",
+    "Compare with the product page price (SAR 99)"
+  ],
+  "testData": {
+    "query": "41697",
+    "price": "99"
+  },
+  "expected": "The suggestion shows 99, the same as the product page.",
+  "source": "feature-recording",
+  "recording": "docs/features/tour-home/2026-12-21-cvlhhf/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R11. Plan: specs/language-switch.plan.md scenario 1.13. Known bug: The suggestion shows 58 for Turtle Protection Vehicle while the product page shows SAR 99. (test checks the expected behaviour; marked test.fail). Playwright code generated from the plan (rule-based)."
+}

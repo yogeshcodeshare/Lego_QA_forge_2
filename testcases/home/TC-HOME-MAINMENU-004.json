@@ -1,0 +1,28 @@
+{
+  "id": "TC-HOME-MAINMENU-004",
+  "title": "EXCLUSIVE and NEW go straight to their category pages",
+  "scenario": "EXCLUSIVE and NEW have no subcategory panel and open their category pages directly",
+  "page": "home",
+  "feature": "main-menu",
+  "priority": "p1",
+  "suites": [
+    "smoke",
+    "regression"
+  ],
+  "automation": "automated",
+  "risk": "none",
+  "riskBy": "ai",
+  "technique": "positive",
+  "spec": "tests/home/tc-home-mainmenu-004.spec.ts",
+  "steps": [
+    "Open /saudi-en/",
+    "Click EXCLUSIVE",
+    "Check that an Exclusive category page with products opens and no dropdown panel appears",
+    "Click 'store logo', then click NEW",
+    "Check that the 'NEW' category page with products opens"
+  ],
+  "expected": "Both menu items open their category pages directly.",
+  "source": "feature-recording",
+  "recording": "docs/features/tour-home/2026-12-21-cvlhhf/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R7. Plan: specs/language-switch.plan.md scenario 1.9. Playwright code generated from the plan (rule-based)."
+}

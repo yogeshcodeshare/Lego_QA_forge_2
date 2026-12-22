@@ -1,0 +1,28 @@
+{
+  "id": "TC-HOME-LANGUAGESWIT-005",
+  "title": "Arabic home page buttons and tiles open Arabic categories",
+  "scenario": "On /saudi-ar/ the hero offer, tiles and 'شاهد الكل' open the /saudi-ar/ versions of the categories",
+  "description": "Tester: all checks must also be done in Arabic.",
+  "page": "home",
+  "feature": "language-switch",
+  "priority": "p1",
+  "suites": [
+    "regression"
+  ],
+  "automation": "automated",
+  "risk": "none",
+  "riskBy": "ai",
+  "technique": "equivalence",
+  "spec": "tests/home/tc-home-languageswit-005.spec.ts",
+  "steps": [
+    "Open /saudi-ar/",
+    "Click 'عرض بنسبة 25%' → /saudi-ar/lego-2-for-25off with products",
+    "Back, click 'حصري' tile → /saudi-ar/exclusive",
+    "Back, click 'عروض' → /saudi-ar/lego-offers-sale",
+    "Back, run every banner button check"
+  ],
+  "expected": "All links stay on /saudi-ar/ and open the right categories.",
+  "source": "feature-recording",
+  "recording": "docs/features/tour-home/2026-12-21-cvlhhf/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R1, R19, R20. Plan: specs/language-switch.plan.md scenario 1.29. Playwright code generated from the plan (rule-based)."
+}

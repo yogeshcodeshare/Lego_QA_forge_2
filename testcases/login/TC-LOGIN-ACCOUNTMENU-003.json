@@ -1,0 +1,25 @@
+{
+  "id": "TC-LOGIN-ACCOUNTMENU-003",
+  "title": "Sign in with empty Email and Password",
+  "scenario": "Submitting empty fields shows required-field errors",
+  "page": "login",
+  "feature": "account-menu",
+  "priority": "p2",
+  "suites": [
+    "regression"
+  ],
+  "automation": "automated",
+  "risk": "none",
+  "riskBy": "ai",
+  "technique": "boundary",
+  "spec": "tests/login/tc-login-accountmenu-003.spec.ts",
+  "steps": [
+    "Open /saudi-en/ and click 'Sign In'",
+    "Leave Email and Password empty and click 'Sign In'",
+    "Check that both fields show a required error and you stay on the login page"
+  ],
+  "expected": "Required errors on Email and Password.",
+  "source": "feature-recording",
+  "recording": "docs/features/tour-home/2026-12-21-cvlhhf/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R18. Plan: specs/language-switch.plan.md scenario 1.24. Playwright code generated from the plan (rule-based)."
+}

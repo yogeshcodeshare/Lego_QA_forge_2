@@ -1,0 +1,30 @@
+{
+  "id": "TC-HOME-HEADER-001",
+  "title": "'store logo' returns to the home page from other pages",
+  "scenario": "Clicking the logo from a category page and a CMS page opens /saudi-en/",
+  "description": "The header shows the logo and SHOP BY / EXCLUSIVE / NEW on every page.",
+  "page": "home",
+  "feature": "header",
+  "priority": "p0",
+  "suites": [
+    "sanity",
+    "smoke",
+    "regression"
+  ],
+  "automation": "automated",
+  "risk": "none",
+  "riskBy": "ai",
+  "technique": "positive",
+  "spec": "tests/home/tc-home-header-001.spec.ts",
+  "steps": [
+    "Open /saudi-en/shop-by/themes/lego-architecture",
+    "Check that the header shows SHOP BY, EXCLUSIVE, NEW",
+    "Click 'store logo'",
+    "Check that /saudi-en/ opens with heading 'LEGO® KSA CERTIFIED STORE'",
+    "Open /saudi-en/faq, click 'store logo' and check that /saudi-en/ opens"
+  ],
+  "expected": "The logo always opens the home page /saudi-en/.",
+  "source": "feature-recording",
+  "recording": "docs/features/tour-home/2026-12-21-cvlhhf/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R4. Plan: specs/language-switch.plan.md scenario 1.5. Playwright code generated from the plan (rule-based)."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "TC-HOME-LANGUAGESWIT-003",
+  "title": "Switch back from Arabic to English with 'English'",
+  "scenario": "Clicking 'English' on /saudi-ar/ opens /saudi-en/ with English texts",
+  "description": "Checks the reverse language switch.",
+  "page": "home",
+  "feature": "language-switch",
+  "priority": "p0",
+  "suites": [
+    "sanity",
+    "smoke",
+    "regression"
+  ],
+  "automation": "automated",
+  "risk": "none",
+  "riskBy": "ai",
+  "technique": "positive",
+  "spec": "tests/home/tc-home-languageswit-003.spec.ts",
+  "steps": [
+    "Open /saudi-ar/",
+    "Click 'English' in the top bar",
+    "Check that the URL is /saudi-en/",
+    "Check the heading 'LEGO® KSA CERTIFIED STORE'",
+    "Check that the menu shows SHOP BY, EXCLUSIVE, NEW, the hero shows 'Shop now' and '25% Offer', and the top bar shows 'العربية'"
+  ],
+  "expected": "/saudi-en/ opens with all texts back in English.",
+  "source": "feature-recording",
+  "recording": "docs/features/tour-home/2026-12-21-cvlhhf/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R2. Plan: specs/language-switch.plan.md scenario 1.3. Playwright code generated from the plan (rule-based)."
+}

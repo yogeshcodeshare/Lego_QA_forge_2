@@ -1,0 +1,28 @@
+{
+  "id": "TC-HOME-MAINMENU-001",
+  "title": "SHOP BY opens a panel with all subcategories",
+  "scenario": "Clicking SHOP BY shows Themes, Interests, Age, Price, LEGO® Merchandise, Occasions, Hard to find, Retiring Soon and Coming soon",
+  "description": "Shot-6 shows a white area while the panel opens. Per the Q5 answer this is a rendering effect, so it is also checked in the visual manual case.",
+  "page": "home",
+  "feature": "main-menu",
+  "priority": "p0",
+  "suites": [
+    "sanity",
+    "smoke",
+    "regression"
+  ],
+  "automation": "automated",
+  "risk": "none",
+  "riskBy": "ai",
+  "technique": "positive",
+  "spec": "tests/home/tc-home-mainmenu-001.spec.ts",
+  "steps": [
+    "Open /saudi-en/",
+    "Click SHOP BY",
+    "Check that the panel lists Themes, Interests, Age, Price, LEGO® Merchandise, Occasions, Hard to find, Retiring Soon, Coming soon"
+  ],
+  "expected": "The panel opens with all nine subcategories readable.",
+  "source": "feature-recording",
+  "recording": "docs/features/tour-home/2026-12-21-cvlhhf/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R5. Plan: specs/language-switch.plan.md scenario 1.6. Playwright code generated from the plan (rule-based)."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "TC-SEARCH-GEN-001",
+  "title": "Search with Enter opens results, and a term with no results is handled",
+  "scenario": "Pressing Enter opens the full search results page. A nonsense term shows an empty-results page, not an error",
+  "page": "search",
+  "feature": "search",
+  "priority": "p1",
+  "suites": [
+    "regression"
+  ],
+  "automation": "automated",
+  "risk": "none",
+  "riskBy": "ai",
+  "technique": "error",
+  "spec": "tests/search/tc-search-gen-001.spec.ts",
+  "steps": [
+    "Open /saudi-en/",
+    "Type '416' and press Enter",
+    "Check that a search results page opens with products",
+    "Type 'zzqxwv' and press Enter",
+    "Check that a search page opens with a 'no results' message, and no server error"
+  ],
+  "testData": {
+    "query": "416",
+    "noResults": "zzqxwv"
+  },
+  "expected": "Results page for 416. A clear no-results message for zzqxwv.",
+  "source": "feature-recording",
+  "recording": "docs/features/tour-home/2026-12-21-cvlhhf/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: C3. Plan: specs/language-switch.plan.md scenario 1.15. Playwright code generated from the plan (rule-based)."
+}

@@ -1,0 +1,26 @@
+{
+  "id": "TC-HOME-QUICKLINKS-001",
+  "title": "Quick-link tiles open their own category pages",
+  "scenario": "New, Exclusive, Bestsellers, Hard to find, Vehicles and Offers each open their category",
+  "page": "home",
+  "feature": "quick-links",
+  "priority": "p0",
+  "suites": [
+    "smoke",
+    "regression"
+  ],
+  "automation": "automated",
+  "risk": "none",
+  "riskBy": "ai",
+  "technique": "positive",
+  "spec": "tests/home/tc-home-quicklinks-001.spec.ts",
+  "steps": [
+    "Open /saudi-en/",
+    "Click each tile and check its URL and products: New → /saudi-en/new, Exclusive → /saudi-en/exclusive, Bestsellers → /saudi-en/bestsellers, Hard to find → /saudi-en/shop-by/hard-to-find, Vehicles → /saudi-en/shop-by/interest/cars, Offers → /saudi-en/lego-offers-sale",
+    "Return to home with Back each time"
+  ],
+  "expected": "Each tile opens its own category with products.",
+  "source": "feature-recording",
+  "recording": "docs/features/tour-home/2026-12-21-cvlhhf/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R20. Plan: specs/language-switch.plan.md scenario 1.27. Playwright code generated from the plan (rule-based)."
+}

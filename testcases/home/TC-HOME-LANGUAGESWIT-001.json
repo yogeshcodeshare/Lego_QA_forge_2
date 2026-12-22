@@ -1,0 +1,30 @@
+{
+  "id": "TC-HOME-LANGUAGESWIT-001",
+  "title": "Switch the home page from English to Arabic with 'العربية'",
+  "scenario": "Clicking 'العربية' opens the Arabic home page with Arabic menu and banner texts",
+  "description": "Checks the language switch in the top bar on the English home page.",
+  "page": "home",
+  "feature": "language-switch",
+  "priority": "p0",
+  "suites": [
+    "sanity",
+    "smoke",
+    "regression"
+  ],
+  "automation": "automated",
+  "risk": "none",
+  "riskBy": "ai",
+  "technique": "positive",
+  "spec": "tests/home/tc-home-languageswit-001.spec.ts",
+  "steps": [
+    "Open /saudi-en/",
+    "Click 'العربية' in the top bar",
+    "Check that the URL is /saudi-en/ → /saudi-ar/",
+    "Check the heading 'متجر LEGO® المعتمد في السعودية'",
+    "Check that the menu shows 'تسوق حسب', 'حصري', 'جديد', the hero shows 'تسوق الآن' and 'عرض بنسبة 25%', and the top bar shows 'English'"
+  ],
+  "expected": "/saudi-ar/ opens. Heading, menu, hero buttons and tiles are in Arabic and the 'English' link is shown.",
+  "source": "feature-recording",
+  "recording": "docs/features/tour-home/2026-12-21-cvlhhf/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R1. Plan: specs/language-switch.plan.md scenario 1.1. Playwright code generated from the plan (rule-based)."
+}

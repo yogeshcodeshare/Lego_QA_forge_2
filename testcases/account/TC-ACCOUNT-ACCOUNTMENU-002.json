@@ -1,0 +1,33 @@
+{
+  "id": "TC-ACCOUNT-ACCOUNTMENU-002",
+  "title": "Logout signs the user out",
+  "scenario": "After Logout, 'You are signed out' shows, the header offers 'Sign In', and the account page needs login again",
+  "page": "account",
+  "feature": "account-menu",
+  "priority": "p0",
+  "suites": [
+    "sanity",
+    "smoke",
+    "regression"
+  ],
+  "automation": "automated",
+  "risk": "destructive",
+  "riskBy": "rules",
+  "technique": "state",
+  "spec": "tests/account/tc-account-accountmenu-002.spec.ts",
+  "steps": [
+    "Sign in as the test user",
+    "Open the account menu and click 'Logout'",
+    "Check that /saudi-en/customer/account/logoutSuccess/ shows 'You are signed out'",
+    "Go to /saudi-en/ and check that 'Sign In' is offered",
+    "Open /saudi-en/customer/account/ and check that you are sent to the login page"
+  ],
+  "testData": {
+    "email": "<test account email>",
+    "password": "<test account password>"
+  },
+  "expected": "The user is logged out everywhere.",
+  "source": "feature-recording",
+  "recording": "docs/features/tour-home/2026-12-21-cvlhhf/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R16. Plan: specs/language-switch.plan.md scenario 1.21. Playwright code generated from the plan (rule-based)."
+}

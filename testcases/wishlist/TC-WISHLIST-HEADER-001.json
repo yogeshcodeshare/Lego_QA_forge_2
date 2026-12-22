@@ -1,0 +1,32 @@
+{
+  "id": "TC-WISHLIST-HEADER-001",
+  "title": "Wishlist icon opens the wishlist page",
+  "scenario": "Logged-in user clicks the heart, /saudi-en/wishlist/ opens, and its products match the header count",
+  "description": "The test account has 20 items (10 per page, page 2 exists).",
+  "page": "wishlist",
+  "feature": "header",
+  "priority": "p1",
+  "suites": [
+    "smoke",
+    "regression"
+  ],
+  "automation": "automated",
+  "risk": "none",
+  "riskBy": "ai",
+  "technique": "positive",
+  "spec": "tests/wishlist/tc-wishlist-header-001.spec.ts",
+  "steps": [
+    "Sign in as the test user",
+    "Click the heart 'Wishlist 20 items'",
+    "Check that /saudi-en/wishlist/ opens with saved products, each with 'Add to Cart' and 'Remove item'",
+    "Count the products on all pages and compare with the header count (20)"
+  ],
+  "testData": {
+    "email": "<test account email>",
+    "password": "<test account password>"
+  },
+  "expected": "Wishlist page opens, and the number of products equals the header count.",
+  "source": "feature-recording",
+  "recording": "docs/features/tour-home/2026-12-21-cvlhhf/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R13. Plan: specs/language-switch.plan.md scenario 1.18. Playwright code generated from the plan (rule-based)."
+}
